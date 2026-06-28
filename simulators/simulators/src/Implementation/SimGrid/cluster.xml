@@ -1,0 +1,109 @@
+<?xml version='1.0'?>
+<!DOCTYPE platform SYSTEM "https://simgrid.org/simgrid.dtd">
+
+<!-- Calibrated from OSU:
+     Latency  ≈ 77 µs
+     Bandwidth ≈ 117 MB/s
+-->
+
+<platform version="4.1">
+  <zone id="world" routing="Full">
+
+    <!-- ================= HOSTS ================= -->
+    <!-- 10 nodes, 4 cores each -->
+    <host id="node-0" speed="10Gf" core="4"/>
+    <host id="node-1" speed="10Gf" core="4"/>
+    <host id="node-2" speed="10Gf" core="4"/>
+    <host id="node-3" speed="10Gf" core="4"/>
+    <host id="node-4" speed="10Gf" core="4"/>
+    <host id="node-5" speed="10Gf" core="4"/>
+    <host id="node-6" speed="10Gf" core="4"/>
+    <host id="node-7" speed="10Gf" core="4"/>
+    <host id="node-8" speed="10Gf" core="4"/>
+    <host id="node-9" speed="10Gf" core="4"/>
+
+    <!-- ================= NETWORK ================= -->
+    <!-- SINGLE shared link (this is critical) -->
+    <link id="net"
+          bandwidth="117MBps"
+          latency="77us"/>
+
+    <!-- ================= LOOPBACK ================= -->
+    <!-- realistic intra-node -->
+    <link id="loop"
+          bandwidth="40GBps"
+          latency="0.5us"
+          sharing_policy="FATPIPE"/>
+
+    <!-- ================= ROUTES ================= -->
+
+    <!-- Intra-node -->
+    <route src="node-0" dst="node-0"><link_ctn id="loop"/></route>
+    <route src="node-1" dst="node-1"><link_ctn id="loop"/></route>
+    <route src="node-2" dst="node-2"><link_ctn id="loop"/></route>
+    <route src="node-3" dst="node-3"><link_ctn id="loop"/></route>
+    <route src="node-4" dst="node-4"><link_ctn id="loop"/></route>
+    <route src="node-5" dst="node-5"><link_ctn id="loop"/></route>
+    <route src="node-6" dst="node-6"><link_ctn id="loop"/></route>
+    <route src="node-7" dst="node-7"><link_ctn id="loop"/></route>
+    <route src="node-8" dst="node-8"><link_ctn id="loop"/></route>
+    <route src="node-9" dst="node-9"><link_ctn id="loop"/></route>
+
+    <!-- Inter-node (ALL share same link → contention modeled) -->
+    <!-- i < j only (SimGrid auto mirrors) -->
+    <route src="node-0" dst="node-1"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-2"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-3"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-4"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-5"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-0" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-1" dst="node-2"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-3"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-4"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-5"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-1" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-2" dst="node-3"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-4"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-5"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-2" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-3" dst="node-4"><link_ctn id="net"/></route>
+    <route src="node-3" dst="node-5"><link_ctn id="net"/></route>
+    <route src="node-3" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-3" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-3" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-3" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-4" dst="node-5"><link_ctn id="net"/></route>
+    <route src="node-4" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-4" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-4" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-4" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-5" dst="node-6"><link_ctn id="net"/></route>
+    <route src="node-5" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-5" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-5" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-6" dst="node-7"><link_ctn id="net"/></route>
+    <route src="node-6" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-6" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-7" dst="node-8"><link_ctn id="net"/></route>
+    <route src="node-7" dst="node-9"><link_ctn id="net"/></route>
+
+    <route src="node-8" dst="node-9"><link_ctn id="net"/></route>
+
+  </zone>
+</platform>

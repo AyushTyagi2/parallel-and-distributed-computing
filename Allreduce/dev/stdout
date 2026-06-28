@@ -1,0 +1,6 @@
+Nodes allocated: node[1-4]
+Total tasks: 4
+Rank 2: local_value = 3, global_sum = 10
+Rank 1: local_value = 2, global_sum = 10
+Rank 3: local_value = 4, global_sum = 10
+Rank 0: local_value = 1, global_sum = 10

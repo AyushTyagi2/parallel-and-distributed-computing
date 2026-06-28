@@ -1,0 +1,7 @@
+srun: got SIGCONT
+slurmstepd-node1: error: *** JOB 1431 ON node1 CANCELLED AT 2026-02-12T18:38:05 ***
+srun: forcing job termination
+slurmstepd-node4: error: *** STEP 1431.2 ON node4 CANCELLED AT 2026-02-12T18:38:05 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: node5: task 1: Terminated
+srun: error: node4: task 0: Terminated

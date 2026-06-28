@@ -1,0 +1,170 @@
+p size time
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 2 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Process 2 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Process 2 received value 42
+Process 2 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Process 2 received value 42
+Process 2 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 2 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Process 2 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 2 received value 42
+Process 2 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 5 received value 42
+Process 7 received value 42
+Process 4 received value 42
+Process 3 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 6 received value 42
+Process 2 received value 42
+Process 1 received value 42
+Process 7 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 4 received value 42
+Process 2 received value 42
+Process 5 received value 42
+Process 3 received value 42
+Process 2 received value 42
+Process 5 received value 42
+Process 7 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 6 received value 42
+Process 4 received value 42
+Process 1 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 5 received value 42
+Process 7 received value 42
+Process 2 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 4 received value 42
+Process 7 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 6 received value 42
+Process 3 received value 42
+Process 4 received value 42
+Process 1 received value 42
+Process 2 received value 42
+Process 5 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 4 received value 42
+Process 1 received value 42
+Process 2 received value 42
+Process 7 received value 42
+Process 5 received value 42
+Process 4 received value 42
+Process 1 received value 42
+Process 2 received value 42
+Process 5 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 7 received value 42
+Process 6 received value 42
+Process 3 received value 42
+Process 4 received value 42
+Process 1 received value 42
+Process 2 received value 42
+Process 7 received value 42
+Process 5 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 3 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 5 received value 42
+Process 7 received value 42
+Process 2 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 4 received value 42
+Process 2 received value 42
+Process 6 received value 42
+Root process 0 broadcasting value 42
+Process 0 received value 42
+Process 4 received value 42
+Process 3 received value 42
+Process 1 received value 42
+Process 7 received value 42
+Process 5 received value 42

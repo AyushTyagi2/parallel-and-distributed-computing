@@ -1,0 +1,58 @@
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_reset_if_to: node3 [0]: pmixp_coll_ring.c:737: 0x2001080858f0: collective timeout seq=1
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_log: node3 [0]: pmixp_coll.c:286: Dumping collective state
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:755: 0x2001080858f0: COLL_FENCE_RING state seq=1
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:758: my peerid: 0:node1
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:765: neighbor id: next 1:node2, prev 1:node2
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:774: Context ptr=0x200108085970, #0, in-use=0
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:774: Context ptr=0x2001080859a8, #1, in-use=0
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:774: Context ptr=0x2001080859e0, #2, in-use=1
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:783: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:787: 	 neighbor contribs [2]:
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:820: 		 done contrib: -
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:822: 		 wait contrib: node2
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:824: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd-node3: error:  mpi/pmix_v5: pmixp_coll_ring_log: node3 [0]: pmixp_coll_ring.c:827: 	 buf (offset/size): 77/16384
+[node4:58544:0:58544] Caught signal 11 (Segmentation fault: address not mapped to object at address 0xf0)
+==== backtrace (tid:  58544) ====
+ 0  /lib/aarch64-linux-gnu/libucs.so.0(ucs_handle_error+0x2b4) [0x7fff39bc0424]
+ 1  /lib/aarch64-linux-gnu/libucs.so.0(+0x305a8) [0x7fff39bc05a8]
+ 2  /lib/aarch64-linux-gnu/libucs.so.0(+0x306d0) [0x7fff39bc06d0]
+ 3  linux-vdso.so.1(__kernel_rt_sigreturn+0) [0x7fff3a4d8808]
+ 4  /lib/aarch64-linux-gnu/libmpi.so.40(mca_pml_ob1_recv_frag_callback_match+0xa0) [0x7fff3a357da4]
+ 5  /lib/aarch64-linux-gnu/libopen-pal.so.80(+0xead04) [0x7fff39b0ad04]
+ 6  /lib/aarch64-linux-gnu/libevent_core-2.1.so.7(+0x1d970) [0x7fff3992d970]
+ 7  /lib/aarch64-linux-gnu/libevent_core-2.1.so.7(event_base_loop+0x414) [0x7fff3992e114]
+ 8  /lib/aarch64-linux-gnu/libopen-pal.so.80(+0x27238) [0x7fff39a47238]
+ 9  /lib/aarch64-linux-gnu/libopen-pal.so.80(opal_progress+0xa8) [0x7fff39a47308]
+10  /lib/aarch64-linux-gnu/libmpi.so.40(ompi_mpi_init+0x43c) [0x7fff3a19e97c]
+11  /lib/aarch64-linux-gnu/libmpi.so.40(MPI_Init+0x80) [0x7fff3a1d2840]
+12  /mnt/gv0/home/ayush/Assignment4/./tp(+0xe80) [0x555654a10e80]
+13  /lib/aarch64-linux-gnu/libc.so.6(+0x2229c) [0x7fff39f6229c]
+14  /lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x9c) [0x7fff39f6237c]
+15  /mnt/gv0/home/ayush/Assignment4/./tp(+0xaf0) [0x555654a10af0]
+=================================
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_reset_if_to: node4 [1]: pmixp_coll_ring.c:737: 0x200120084f50: collective timeout seq=1
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_log: node4 [1]: pmixp_coll.c:286: Dumping collective state
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:755: 0x200120084f50: COLL_FENCE_RING state seq=1
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:758: my peerid: 1:node2
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:765: neighbor id: next 0:node1, prev 0:node1
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:774: Context ptr=0x200120084fd0, #0, in-use=0
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:774: Context ptr=0x200120085008, #1, in-use=0
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:774: Context ptr=0x200120085040, #2, in-use=1
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:783: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:787: 	 neighbor contribs [2]:
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:820: 		 done contrib: -
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:822: 		 wait contrib: node1
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:824: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd-node4: error:  mpi/pmix_v5: pmixp_coll_ring_log: node4 [1]: pmixp_coll_ring.c:827: 	 buf (offset/size): 56/16384
+slurmstepd-node3: error: *** STEP 1408.61 ON node3 CANCELLED AT 2026-02-12T18:26:51 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: node4: task 1: Segmentation fault
+srun: error: node3: task 0: Exited with exit code 14
+srun: got SIGCONT
+slurmstepd-node1: error: *** JOB 1408 ON node1 CANCELLED AT 2026-02-12T18:27:44 ***
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-node3: error: *** STEP 1408.111 ON node3 CANCELLED AT 2026-02-12T18:27:44 ***
+srun: error: node4: task 1: Terminated
+srun: error: node3: task 0: Terminated

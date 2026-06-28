@@ -1,0 +1,793 @@
+num_ranks 24
+
+rank 0 {
+l1: send 1b to 1 tag 1000000
+l2: recv 1b from 23 tag 1000000
+l3: send 1b to 2 tag 1000000
+l3 requires l2
+l4: recv 1b from 22 tag 1000000
+l5: send 1b to 4 tag 1000000
+l5 requires l4
+l6: recv 1b from 20 tag 1000000
+l7: send 1b to 8 tag 1000000
+l7 requires l6
+l8: recv 1b from 16 tag 1000000
+l9: send 1b to 16 tag 1000000
+l9 requires l8
+l10: recv 1b from 8 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 13000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13783000
+l13 requires l11
+}
+
+rank 1 {
+l1: send 1b to 2 tag 1000000
+l2: recv 1b from 0 tag 1000000
+l3: send 1b to 3 tag 1000000
+l3 requires l2
+l4: recv 1b from 23 tag 1000000
+l5: send 1b to 5 tag 1000000
+l5 requires l4
+l6: recv 1b from 21 tag 1000000
+l7: send 1b to 9 tag 1000000
+l7 requires l6
+l8: recv 1b from 17 tag 1000000
+l9: send 1b to 17 tag 1000000
+l9 requires l8
+l10: recv 1b from 9 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14815000
+l13 requires l11
+}
+
+rank 2 {
+l1: send 1b to 3 tag 1000000
+l2: recv 1b from 1 tag 1000000
+l3: send 1b to 4 tag 1000000
+l3 requires l2
+l4: recv 1b from 0 tag 1000000
+l5: send 1b to 6 tag 1000000
+l5 requires l4
+l6: recv 1b from 22 tag 1000000
+l7: send 1b to 10 tag 1000000
+l7 requires l6
+l8: recv 1b from 18 tag 1000000
+l9: send 1b to 18 tag 1000000
+l9 requires l8
+l10: recv 1b from 10 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 14000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14590000
+l13 requires l11
+}
+
+rank 3 {
+l1: send 1b to 4 tag 1000000
+l2: recv 1b from 2 tag 1000000
+l3: send 1b to 5 tag 1000000
+l3 requires l2
+l4: recv 1b from 1 tag 1000000
+l5: send 1b to 7 tag 1000000
+l5 requires l4
+l6: recv 1b from 23 tag 1000000
+l7: send 1b to 11 tag 1000000
+l7 requires l6
+l8: recv 1b from 19 tag 1000000
+l9: send 1b to 19 tag 1000000
+l9 requires l8
+l10: recv 1b from 11 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 15000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14014000
+l13 requires l11
+}
+
+rank 4 {
+l1: send 1b to 5 tag 1000000
+l2: recv 1b from 3 tag 1000000
+l3: send 1b to 6 tag 1000000
+l3 requires l2
+l4: recv 1b from 2 tag 1000000
+l5: send 1b to 8 tag 1000000
+l5 requires l4
+l6: recv 1b from 0 tag 1000000
+l7: send 1b to 12 tag 1000000
+l7 requires l6
+l8: recv 1b from 20 tag 1000000
+l9: send 1b to 20 tag 1000000
+l9 requires l8
+l10: recv 1b from 12 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 16000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13710000
+l13 requires l11
+}
+
+rank 5 {
+l1: send 1b to 6 tag 1000000
+l2: recv 1b from 4 tag 1000000
+l3: send 1b to 7 tag 1000000
+l3 requires l2
+l4: recv 1b from 3 tag 1000000
+l5: send 1b to 9 tag 1000000
+l5 requires l4
+l6: recv 1b from 1 tag 1000000
+l7: send 1b to 13 tag 1000000
+l7 requires l6
+l8: recv 1b from 21 tag 1000000
+l9: send 1b to 21 tag 1000000
+l9 requires l8
+l10: recv 1b from 13 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14076000
+l13 requires l11
+}
+
+rank 6 {
+l1: send 1b to 7 tag 1000000
+l2: recv 1b from 5 tag 1000000
+l3: send 1b to 8 tag 1000000
+l3 requires l2
+l4: recv 1b from 4 tag 1000000
+l5: send 1b to 10 tag 1000000
+l5 requires l4
+l6: recv 1b from 2 tag 1000000
+l7: send 1b to 14 tag 1000000
+l7 requires l6
+l8: recv 1b from 22 tag 1000000
+l9: send 1b to 22 tag 1000000
+l9 requires l8
+l10: recv 1b from 14 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13469000
+l13 requires l11
+}
+
+rank 7 {
+l1: send 1b to 8 tag 1000000
+l2: recv 1b from 6 tag 1000000
+l3: send 1b to 9 tag 1000000
+l3 requires l2
+l4: recv 1b from 5 tag 1000000
+l5: send 1b to 11 tag 1000000
+l5 requires l4
+l6: recv 1b from 3 tag 1000000
+l7: send 1b to 15 tag 1000000
+l7 requires l6
+l8: recv 1b from 23 tag 1000000
+l9: send 1b to 23 tag 1000000
+l9 requires l8
+l10: recv 1b from 15 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 11736000
+l13 requires l11
+}
+
+rank 8 {
+l1: send 1b to 9 tag 1000000
+l2: recv 1b from 7 tag 1000000
+l3: send 1b to 10 tag 1000000
+l3 requires l2
+l4: recv 1b from 6 tag 1000000
+l5: send 1b to 12 tag 1000000
+l5 requires l4
+l6: recv 1b from 4 tag 1000000
+l7: send 1b to 16 tag 1000000
+l7 requires l6
+l8: recv 1b from 0 tag 1000000
+l9: send 1b to 0 tag 1000000
+l9 requires l8
+l10: recv 1b from 16 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 15000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13021000
+l13 requires l11
+}
+
+rank 9 {
+l1: send 1b to 10 tag 1000000
+l2: recv 1b from 8 tag 1000000
+l3: send 1b to 11 tag 1000000
+l3 requires l2
+l4: recv 1b from 7 tag 1000000
+l5: send 1b to 13 tag 1000000
+l5 requires l4
+l6: recv 1b from 5 tag 1000000
+l7: send 1b to 17 tag 1000000
+l7 requires l6
+l8: recv 1b from 1 tag 1000000
+l9: send 1b to 1 tag 1000000
+l9 requires l8
+l10: recv 1b from 17 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 10000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13360000
+l13 requires l11
+}
+
+rank 10 {
+l1: send 1b to 11 tag 1000000
+l2: recv 1b from 9 tag 1000000
+l3: send 1b to 12 tag 1000000
+l3 requires l2
+l4: recv 1b from 8 tag 1000000
+l5: send 1b to 14 tag 1000000
+l5 requires l4
+l6: recv 1b from 6 tag 1000000
+l7: send 1b to 18 tag 1000000
+l7 requires l6
+l8: recv 1b from 2 tag 1000000
+l9: send 1b to 2 tag 1000000
+l9 requires l8
+l10: recv 1b from 18 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 13000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13339000
+l13 requires l11
+}
+
+rank 11 {
+l1: send 1b to 12 tag 1000000
+l2: recv 1b from 10 tag 1000000
+l3: send 1b to 13 tag 1000000
+l3 requires l2
+l4: recv 1b from 9 tag 1000000
+l5: send 1b to 15 tag 1000000
+l5 requires l4
+l6: recv 1b from 7 tag 1000000
+l7: send 1b to 19 tag 1000000
+l7 requires l6
+l8: recv 1b from 3 tag 1000000
+l9: send 1b to 3 tag 1000000
+l9 requires l8
+l10: recv 1b from 19 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14349000
+l13 requires l11
+}
+
+rank 12 {
+l1: send 1b to 13 tag 1000000
+l2: recv 1b from 11 tag 1000000
+l3: send 1b to 14 tag 1000000
+l3 requires l2
+l4: recv 1b from 10 tag 1000000
+l5: send 1b to 16 tag 1000000
+l5 requires l4
+l6: recv 1b from 8 tag 1000000
+l7: send 1b to 20 tag 1000000
+l7 requires l6
+l8: recv 1b from 4 tag 1000000
+l9: send 1b to 4 tag 1000000
+l9 requires l8
+l10: recv 1b from 20 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 15000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13403000
+l13 requires l11
+}
+
+rank 13 {
+l1: send 1b to 14 tag 1000000
+l2: recv 1b from 12 tag 1000000
+l3: send 1b to 15 tag 1000000
+l3 requires l2
+l4: recv 1b from 11 tag 1000000
+l5: send 1b to 17 tag 1000000
+l5 requires l4
+l6: recv 1b from 9 tag 1000000
+l7: send 1b to 21 tag 1000000
+l7 requires l6
+l8: recv 1b from 5 tag 1000000
+l9: send 1b to 5 tag 1000000
+l9 requires l8
+l10: recv 1b from 21 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14405000
+l13 requires l11
+}
+
+rank 14 {
+l1: send 1b to 15 tag 1000000
+l2: recv 1b from 13 tag 1000000
+l3: send 1b to 16 tag 1000000
+l3 requires l2
+l4: recv 1b from 12 tag 1000000
+l5: send 1b to 18 tag 1000000
+l5 requires l4
+l6: recv 1b from 10 tag 1000000
+l7: send 1b to 22 tag 1000000
+l7 requires l6
+l8: recv 1b from 6 tag 1000000
+l9: send 1b to 6 tag 1000000
+l9 requires l8
+l10: recv 1b from 22 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 11000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13900000
+l13 requires l11
+}
+
+rank 15 {
+l1: send 1b to 16 tag 1000000
+l2: recv 1b from 14 tag 1000000
+l3: send 1b to 17 tag 1000000
+l3 requires l2
+l4: recv 1b from 13 tag 1000000
+l5: send 1b to 19 tag 1000000
+l5 requires l4
+l6: recv 1b from 11 tag 1000000
+l7: send 1b to 23 tag 1000000
+l7 requires l6
+l8: recv 1b from 7 tag 1000000
+l9: send 1b to 7 tag 1000000
+l9 requires l8
+l10: recv 1b from 23 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 13000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14050000
+l13 requires l11
+}
+
+rank 16 {
+l1: send 1b to 17 tag 1000000
+l2: recv 1b from 15 tag 1000000
+l3: send 1b to 18 tag 1000000
+l3 requires l2
+l4: recv 1b from 14 tag 1000000
+l5: send 1b to 20 tag 1000000
+l5 requires l4
+l6: recv 1b from 12 tag 1000000
+l7: send 1b to 0 tag 1000000
+l7 requires l6
+l8: recv 1b from 8 tag 1000000
+l9: send 1b to 8 tag 1000000
+l9 requires l8
+l10: recv 1b from 0 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14523000
+l13 requires l11
+}
+
+rank 17 {
+l1: send 1b to 18 tag 1000000
+l2: recv 1b from 16 tag 1000000
+l3: send 1b to 19 tag 1000000
+l3 requires l2
+l4: recv 1b from 15 tag 1000000
+l5: send 1b to 21 tag 1000000
+l5 requires l4
+l6: recv 1b from 13 tag 1000000
+l7: send 1b to 1 tag 1000000
+l7 requires l6
+l8: recv 1b from 9 tag 1000000
+l9: send 1b to 9 tag 1000000
+l9 requires l8
+l10: recv 1b from 1 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 16000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13291000
+l13 requires l11
+}
+
+rank 18 {
+l1: send 1b to 19 tag 1000000
+l2: recv 1b from 17 tag 1000000
+l3: send 1b to 20 tag 1000000
+l3 requires l2
+l4: recv 1b from 16 tag 1000000
+l5: send 1b to 22 tag 1000000
+l5 requires l4
+l6: recv 1b from 14 tag 1000000
+l7: send 1b to 2 tag 1000000
+l7 requires l6
+l8: recv 1b from 10 tag 1000000
+l9: send 1b to 10 tag 1000000
+l9 requires l8
+l10: recv 1b from 2 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 13000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 12508000
+l13 requires l11
+}
+
+rank 19 {
+l1: send 1b to 20 tag 1000000
+l2: recv 1b from 18 tag 1000000
+l3: send 1b to 21 tag 1000000
+l3 requires l2
+l4: recv 1b from 17 tag 1000000
+l5: send 1b to 23 tag 1000000
+l5 requires l4
+l6: recv 1b from 15 tag 1000000
+l7: send 1b to 3 tag 1000000
+l7 requires l6
+l8: recv 1b from 11 tag 1000000
+l9: send 1b to 11 tag 1000000
+l9 requires l8
+l10: recv 1b from 3 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 14435000
+l13 requires l11
+}
+
+rank 20 {
+l1: send 1b to 21 tag 1000000
+l2: recv 1b from 19 tag 1000000
+l3: send 1b to 22 tag 1000000
+l3 requires l2
+l4: recv 1b from 18 tag 1000000
+l5: send 1b to 0 tag 1000000
+l5 requires l4
+l6: recv 1b from 16 tag 1000000
+l7: send 1b to 4 tag 1000000
+l7 requires l6
+l8: recv 1b from 12 tag 1000000
+l9: send 1b to 12 tag 1000000
+l9 requires l8
+l10: recv 1b from 4 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 15000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13782000
+l13 requires l11
+}
+
+rank 21 {
+l1: send 1b to 22 tag 1000000
+l2: recv 1b from 20 tag 1000000
+l3: send 1b to 23 tag 1000000
+l3 requires l2
+l4: recv 1b from 19 tag 1000000
+l5: send 1b to 1 tag 1000000
+l5 requires l4
+l6: recv 1b from 17 tag 1000000
+l7: send 1b to 5 tag 1000000
+l7 requires l6
+l8: recv 1b from 13 tag 1000000
+l9: send 1b to 13 tag 1000000
+l9 requires l8
+l10: recv 1b from 5 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 10000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 12995000
+l13 requires l11
+}
+
+rank 22 {
+l1: send 1b to 23 tag 1000000
+l2: recv 1b from 21 tag 1000000
+l3: send 1b to 0 tag 1000000
+l3 requires l2
+l4: recv 1b from 20 tag 1000000
+l5: send 1b to 2 tag 1000000
+l5 requires l4
+l6: recv 1b from 18 tag 1000000
+l7: send 1b to 6 tag 1000000
+l7 requires l6
+l8: recv 1b from 14 tag 1000000
+l9: send 1b to 14 tag 1000000
+l9 requires l8
+l10: recv 1b from 6 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 12000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 12346000
+l13 requires l11
+}
+
+rank 23 {
+l1: send 1b to 0 tag 1000000
+l2: recv 1b from 22 tag 1000000
+l3: send 1b to 1 tag 1000000
+l3 requires l2
+l4: recv 1b from 21 tag 1000000
+l5: send 1b to 3 tag 1000000
+l5 requires l4
+l6: recv 1b from 19 tag 1000000
+l7: send 1b to 7 tag 1000000
+l7 requires l6
+l8: recv 1b from 15 tag 1000000
+l9: send 1b to 15 tag 1000000
+l9 requires l8
+l10: recv 1b from 7 tag 1000000
+l11: calc 0
+l11 requires l1
+l11 requires l3
+l11 requires l5
+l11 requires l7
+l11 requires l9
+l11 requires l10
+l12: calc 10000
+l1 requires l12
+l2 requires l12
+l4 requires l12
+l6 requires l12
+l8 requires l12
+l10 requires l12
+l13: calc 13369000
+l13 requires l11
+}

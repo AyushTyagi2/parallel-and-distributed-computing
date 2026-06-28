@@ -1,0 +1,8 @@
+Nodes allocated: node[1-4]
+Total tasks: 4
+MPI Monte Carlo Pi (Server = Rank 3)
+Total processes = 4
+
+Total samples = 300000
+Estimated Pi  = 3.140000
+Execution time = 0.053340 seconds

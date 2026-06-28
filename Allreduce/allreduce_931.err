@@ -1,0 +1,8 @@
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-node1: error: *** JOB 931 ON node1 CANCELLED AT 2026-02-05T18:19:36 DUE TO TIME LIMIT ***
+slurmstepd-node1: error: *** STEP 931.0 ON node1 CANCELLED AT 2026-02-05T18:19:36 DUE TO TIME LIMIT ***
+srun: got SIGCONT
+srun: error: node2: task 1: Terminated
+srun: forcing job termination
+srun: error: node3: task 2: Terminated
+srun: error: node1: task 0: Terminated

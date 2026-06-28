@@ -1,0 +1,4582 @@
+num_ranks 6
+
+rank 0 {
+l1: send 1b to 1 tag 1000000
+l2: recv 1b from 5 tag 1000000
+l3: send 1b to 2 tag 1000000
+l3 requires l2
+l4: recv 1b from 4 tag 1000000
+l5: send 1b to 4 tag 1000000
+l5 requires l4
+l6: recv 1b from 2 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1515000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 1 tag 0
+l10: recv 174764b from 5 tag 0
+l11: calc 278000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 1 tag 0
+l13: recv 174764b from 5 tag 0
+l14: calc 216000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 1 tag 0
+l16: recv 174764b from 5 tag 0
+l17: calc 225000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 1 tag 0
+l19: recv 174764b from 5 tag 0
+l20: calc 237000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 1 tag 0
+l22: recv 174764b from 5 tag 0
+l23: calc 236000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 1 tag 1
+l25: recv 174764b from 5 tag 1
+l26: calc 238000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 1 tag 1
+l28: recv 174764b from 5 tag 1
+l29: calc 2000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 1 tag 1
+l31: recv 174764b from 5 tag 1
+l32: calc 1000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 1 tag 1
+l34: recv 174764b from 5 tag 1
+l35: calc 1000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 1 tag 1
+l37: recv 174764b from 5 tag 1
+l38: calc 1000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 1 tag 0
+l40: recv 174764b from 5 tag 0
+l41: calc 112000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 1 tag 0
+l43: recv 174764b from 5 tag 0
+l44: calc 215000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 1 tag 0
+l46: recv 174764b from 5 tag 0
+l47: calc 217000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 1 tag 0
+l49: recv 174764b from 5 tag 0
+l50: calc 214000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 1 tag 0
+l52: recv 174764b from 5 tag 0
+l53: calc 216000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 1 tag 1
+l55: recv 174764b from 5 tag 1
+l56: calc 235000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 1 tag 1
+l58: recv 174764b from 5 tag 1
+l59: calc 2000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 1 tag 1
+l61: recv 174764b from 5 tag 1
+l62: calc 1000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 1 tag 1
+l64: recv 174764b from 5 tag 1
+l65: calc 2000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 1 tag 1
+l67: recv 174764b from 5 tag 1
+l68: calc 3000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 1 tag 0
+l70: recv 174764b from 5 tag 0
+l71: calc 159000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 1 tag 0
+l73: recv 174764b from 5 tag 0
+l74: calc 219000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 1 tag 0
+l76: recv 174764b from 5 tag 0
+l77: calc 222000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 1 tag 0
+l79: recv 174764b from 5 tag 0
+l80: calc 219000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 1 tag 0
+l82: recv 174764b from 5 tag 0
+l83: calc 298000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 1 tag 1
+l85: recv 174764b from 5 tag 1
+l86: calc 240000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 1 tag 1
+l88: recv 174764b from 5 tag 1
+l89: calc 2000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 1 tag 1
+l91: recv 174764b from 5 tag 1
+l92: calc 2000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 1 tag 1
+l94: recv 174764b from 5 tag 1
+l95: calc 1000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 1 tag 1
+l97: recv 174764b from 5 tag 1
+l98: calc 2000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 1 tag 0
+l100: recv 174764b from 5 tag 0
+l101: calc 144000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 1 tag 0
+l103: recv 174764b from 5 tag 0
+l104: calc 241000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 1 tag 0
+l106: recv 174764b from 5 tag 0
+l107: calc 221000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 1 tag 0
+l109: recv 174764b from 5 tag 0
+l110: calc 285000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 1 tag 0
+l112: recv 174764b from 5 tag 0
+l113: calc 220000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 1 tag 1
+l115: recv 174764b from 5 tag 1
+l116: calc 237000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 1 tag 1
+l118: recv 174764b from 5 tag 1
+l119: calc 4000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 1 tag 1
+l121: recv 174764b from 5 tag 1
+l122: calc 2000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 1 tag 1
+l124: recv 174764b from 5 tag 1
+l125: calc 2000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 1 tag 1
+l127: recv 174764b from 5 tag 1
+l128: calc 3000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 1 tag 0
+l130: recv 174764b from 5 tag 0
+l131: calc 188000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 1 tag 0
+l133: recv 174764b from 5 tag 0
+l134: calc 220000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 1 tag 0
+l136: recv 174764b from 5 tag 0
+l137: calc 220000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 1 tag 0
+l139: recv 174764b from 5 tag 0
+l140: calc 223000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 1 tag 0
+l142: recv 174764b from 5 tag 0
+l143: calc 219000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 1 tag 1
+l145: recv 174764b from 5 tag 1
+l146: calc 221000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 1 tag 1
+l148: recv 174764b from 5 tag 1
+l149: calc 1000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 1 tag 1
+l151: recv 174764b from 5 tag 1
+l152: calc 1000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 1 tag 1
+l154: recv 174764b from 5 tag 1
+l155: calc 2000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 1 tag 1
+l157: recv 174764b from 5 tag 1
+l158: calc 1000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 1 tag 0
+l160: recv 174764b from 5 tag 0
+l161: calc 115000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 1 tag 0
+l163: recv 174764b from 5 tag 0
+l164: calc 215000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 1 tag 0
+l166: recv 174764b from 5 tag 0
+l167: calc 218000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 1 tag 0
+l169: recv 174764b from 5 tag 0
+l170: calc 229000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 1 tag 0
+l172: recv 174764b from 5 tag 0
+l173: calc 233000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 1 tag 1
+l175: recv 174764b from 5 tag 1
+l176: calc 236000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 1 tag 1
+l178: recv 174764b from 5 tag 1
+l179: calc 1000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 1 tag 1
+l181: recv 174764b from 5 tag 1
+l182: calc 1000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 1 tag 1
+l184: recv 174764b from 5 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 1 tag 1
+l187: recv 174764b from 5 tag 1
+l188: calc 1000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 1 tag 0
+l190: recv 174764b from 5 tag 0
+l191: calc 110000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 1 tag 0
+l193: recv 174764b from 5 tag 0
+l194: calc 214000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 1 tag 0
+l196: recv 174764b from 5 tag 0
+l197: calc 221000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 1 tag 0
+l199: recv 174764b from 5 tag 0
+l200: calc 234000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 1 tag 0
+l202: recv 174764b from 5 tag 0
+l203: calc 233000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 1 tag 1
+l205: recv 174764b from 5 tag 1
+l206: calc 243000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 1 tag 1
+l208: recv 174764b from 5 tag 1
+l209: calc 3000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 1 tag 1
+l211: recv 174764b from 5 tag 1
+l212: calc 2000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 1 tag 1
+l214: recv 174764b from 5 tag 1
+l215: calc 3000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 1 tag 1
+l217: recv 174764b from 5 tag 1
+l218: calc 2000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 1 tag 0
+l220: recv 174764b from 5 tag 0
+l221: calc 147000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 1 tag 0
+l223: recv 174764b from 5 tag 0
+l224: calc 217000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 1 tag 0
+l226: recv 174764b from 5 tag 0
+l227: calc 288000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 1 tag 0
+l229: recv 174764b from 5 tag 0
+l230: calc 217000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 1 tag 0
+l232: recv 174764b from 5 tag 0
+l233: calc 279000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 1 tag 1
+l235: recv 174764b from 5 tag 1
+l236: calc 237000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 1 tag 1
+l238: recv 174764b from 5 tag 1
+l239: calc 1000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 1 tag 1
+l241: recv 174764b from 5 tag 1
+l242: calc 2000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 1 tag 1
+l244: recv 174764b from 5 tag 1
+l245: calc 2000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 1 tag 1
+l247: recv 174764b from 5 tag 1
+l248: calc 2000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 1 tag 0
+l250: recv 174764b from 5 tag 0
+l251: calc 193000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 1 tag 0
+l253: recv 174764b from 5 tag 0
+l254: calc 232000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 1 tag 0
+l256: recv 174764b from 5 tag 0
+l257: calc 219000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 1 tag 0
+l259: recv 174764b from 5 tag 0
+l260: calc 216000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 1 tag 0
+l262: recv 174764b from 5 tag 0
+l263: calc 219000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 1 tag 1
+l265: recv 174764b from 5 tag 1
+l266: calc 222000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 1 tag 1
+l268: recv 174764b from 5 tag 1
+l269: calc 1000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 1 tag 1
+l271: recv 174764b from 5 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 1 tag 1
+l274: recv 174764b from 5 tag 1
+l275: calc 1000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 1 tag 1
+l277: recv 174764b from 5 tag 1
+l278: calc 1000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 1 tag 0
+l280: recv 174764b from 5 tag 0
+l281: calc 115000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 1 tag 0
+l283: recv 174764b from 5 tag 0
+l284: calc 214000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 1 tag 0
+l286: recv 174764b from 5 tag 0
+l287: calc 217000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 1 tag 0
+l289: recv 174764b from 5 tag 0
+l290: calc 216000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 1 tag 0
+l292: recv 174764b from 5 tag 0
+l293: calc 219000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 1 tag 1
+l295: recv 174764b from 5 tag 1
+l296: calc 228000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 1 tag 1
+l298: recv 174764b from 5 tag 1
+l299: calc 1000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 1 tag 1
+l301: recv 174764b from 5 tag 1
+l302: calc 1000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 1 tag 1
+l304: recv 174764b from 5 tag 1
+l305: calc 2000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 1 tag 1
+l307: recv 174764b from 5 tag 1
+l308: calc 2000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 1 tag 1000001
+l310: recv 1b from 5 tag 1000001
+l311: send 1b to 2 tag 1000001
+l311 requires l310
+l312: recv 1b from 4 tag 1000001
+l313: send 1b to 4 tag 1000001
+l313 requires l312
+l314: recv 1b from 2 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 2000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: send 1048584b to 1 tag 1000002
+l318: recv 1048584b from 1 tag 1000002
+l319: calc 0
+l319 requires l317
+l319 requires l318
+l320: calc 1255000
+l317 requires l320
+l318 requires l320
+l320 requires l315
+l321: recv 4b from 1 tag 1000003
+l322: recv 4b from 2 tag 1000003
+l323: recv 4b from 4 tag 1000003
+l324: calc 0
+l324 requires l321
+l324 requires l322
+l324 requires l323
+l325: calc 891000
+l321 requires l325
+l322 requires l325
+l323 requires l325
+l325 requires l319
+l326: calc 1770000
+l326 requires l324
+}
+
+rank 1 {
+l1: send 1b to 2 tag 1000000
+l2: recv 1b from 0 tag 1000000
+l3: send 1b to 3 tag 1000000
+l3 requires l2
+l4: recv 1b from 5 tag 1000000
+l5: send 1b to 5 tag 1000000
+l5 requires l4
+l6: recv 1b from 3 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1367000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 2 tag 0
+l10: recv 174764b from 0 tag 0
+l11: calc 245000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 2 tag 0
+l13: recv 174764b from 0 tag 0
+l14: calc 225000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 2 tag 0
+l16: recv 174764b from 0 tag 0
+l17: calc 234000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 2 tag 0
+l19: recv 174764b from 0 tag 0
+l20: calc 234000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 2 tag 0
+l22: recv 174764b from 0 tag 0
+l23: calc 235000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 2 tag 1
+l25: recv 174764b from 0 tag 1
+l26: calc 234000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 2 tag 1
+l28: recv 174764b from 0 tag 1
+l29: calc 1000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 2 tag 1
+l31: recv 174764b from 0 tag 1
+l32: calc 2000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 2 tag 1
+l34: recv 174764b from 0 tag 1
+l35: calc 2000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 2 tag 1
+l37: recv 174764b from 0 tag 1
+l38: calc 1000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 2 tag 0
+l40: recv 174764b from 0 tag 0
+l41: calc 126000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 2 tag 0
+l43: recv 174764b from 0 tag 0
+l44: calc 234000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 2 tag 0
+l46: recv 174764b from 0 tag 0
+l47: calc 232000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 2 tag 0
+l49: recv 174764b from 0 tag 0
+l50: calc 232000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 2 tag 0
+l52: recv 174764b from 0 tag 0
+l53: calc 234000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 2 tag 1
+l55: recv 174764b from 0 tag 1
+l56: calc 253000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 2 tag 1
+l58: recv 174764b from 0 tag 1
+l59: calc 1000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 2 tag 1
+l61: recv 174764b from 0 tag 1
+l62: calc 1000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 2 tag 1
+l64: recv 174764b from 0 tag 1
+l65: calc 1000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 2 tag 1
+l67: recv 174764b from 0 tag 1
+l68: calc 1000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 2 tag 0
+l70: recv 174764b from 0 tag 0
+l71: calc 105000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 2 tag 0
+l73: recv 174764b from 0 tag 0
+l74: calc 225000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 2 tag 0
+l76: recv 174764b from 0 tag 0
+l77: calc 232000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 2 tag 0
+l79: recv 174764b from 0 tag 0
+l80: calc 231000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 2 tag 0
+l82: recv 174764b from 0 tag 0
+l83: calc 228000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 2 tag 1
+l85: recv 174764b from 0 tag 1
+l86: calc 235000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 2 tag 1
+l88: recv 174764b from 0 tag 1
+l89: calc 1000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 2 tag 1
+l91: recv 174764b from 0 tag 1
+l92: calc 2000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 2 tag 1
+l94: recv 174764b from 0 tag 1
+l95: calc 1000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 2 tag 1
+l97: recv 174764b from 0 tag 1
+l98: calc 1000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 2 tag 0
+l100: recv 174764b from 0 tag 0
+l101: calc 89000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 2 tag 0
+l103: recv 174764b from 0 tag 0
+l104: calc 332000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 2 tag 0
+l106: recv 174764b from 0 tag 0
+l107: calc 212000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 2 tag 0
+l109: recv 174764b from 0 tag 0
+l110: calc 233000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 2 tag 0
+l112: recv 174764b from 0 tag 0
+l113: calc 236000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 2 tag 1
+l115: recv 174764b from 0 tag 1
+l116: calc 237000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 2 tag 1
+l118: recv 174764b from 0 tag 1
+l119: calc 1000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 2 tag 1
+l121: recv 174764b from 0 tag 1
+l122: calc 1000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 2 tag 1
+l124: recv 174764b from 0 tag 1
+l125: calc 1000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 2 tag 1
+l127: recv 174764b from 0 tag 1
+l128: calc 2000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 2 tag 0
+l130: recv 174764b from 0 tag 0
+l131: calc 123000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 2 tag 0
+l133: recv 174764b from 0 tag 0
+l134: calc 215000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 2 tag 0
+l136: recv 174764b from 0 tag 0
+l137: calc 220000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 2 tag 0
+l139: recv 174764b from 0 tag 0
+l140: calc 233000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 2 tag 0
+l142: recv 174764b from 0 tag 0
+l143: calc 235000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 2 tag 1
+l145: recv 174764b from 0 tag 1
+l146: calc 234000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 2 tag 1
+l148: recv 174764b from 0 tag 1
+l149: calc 2000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 2 tag 1
+l151: recv 174764b from 0 tag 1
+l152: calc 2000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 2 tag 1
+l154: recv 174764b from 0 tag 1
+l155: calc 1000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 2 tag 1
+l157: recv 174764b from 0 tag 1
+l158: calc 1000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 2 tag 0
+l160: recv 174764b from 0 tag 0
+l161: calc 95000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 2 tag 0
+l163: recv 174764b from 0 tag 0
+l164: calc 225000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 2 tag 0
+l166: recv 174764b from 0 tag 0
+l167: calc 232000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 2 tag 0
+l169: recv 174764b from 0 tag 0
+l170: calc 232000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 2 tag 0
+l172: recv 174764b from 0 tag 0
+l173: calc 234000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 2 tag 1
+l175: recv 174764b from 0 tag 1
+l176: calc 235000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 2 tag 1
+l178: recv 174764b from 0 tag 1
+l179: calc 1000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 2 tag 1
+l181: recv 174764b from 0 tag 1
+l182: calc 1000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 2 tag 1
+l184: recv 174764b from 0 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 2 tag 1
+l187: recv 174764b from 0 tag 1
+l188: calc 2000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 2 tag 0
+l190: recv 174764b from 0 tag 0
+l191: calc 89000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 2 tag 0
+l193: recv 174764b from 0 tag 0
+l194: calc 213000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 2 tag 0
+l196: recv 174764b from 0 tag 0
+l197: calc 212000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 2 tag 0
+l199: recv 174764b from 0 tag 0
+l200: calc 232000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 2 tag 0
+l202: recv 174764b from 0 tag 0
+l203: calc 233000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 2 tag 1
+l205: recv 174764b from 0 tag 1
+l206: calc 235000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 2 tag 1
+l208: recv 174764b from 0 tag 1
+l209: calc 1000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 2 tag 1
+l211: recv 174764b from 0 tag 1
+l212: calc 1000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 2 tag 1
+l214: recv 174764b from 0 tag 1
+l215: calc 1000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 2 tag 1
+l217: recv 174764b from 0 tag 1
+l218: calc 1000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 2 tag 0
+l220: recv 174764b from 0 tag 0
+l221: calc 86000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 2 tag 0
+l223: recv 174764b from 0 tag 0
+l224: calc 213000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 2 tag 0
+l226: recv 174764b from 0 tag 0
+l227: calc 210000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 2 tag 0
+l229: recv 174764b from 0 tag 0
+l230: calc 232000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 2 tag 0
+l232: recv 174764b from 0 tag 0
+l233: calc 233000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 2 tag 1
+l235: recv 174764b from 0 tag 1
+l236: calc 242000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 2 tag 1
+l238: recv 174764b from 0 tag 1
+l239: calc 1000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 2 tag 1
+l241: recv 174764b from 0 tag 1
+l242: calc 2000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 2 tag 1
+l244: recv 174764b from 0 tag 1
+l245: calc 1000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 2 tag 1
+l247: recv 174764b from 0 tag 1
+l248: calc 2000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 2 tag 0
+l250: recv 174764b from 0 tag 0
+l251: calc 100000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 2 tag 0
+l253: recv 174764b from 0 tag 0
+l254: calc 221000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 2 tag 0
+l256: recv 174764b from 0 tag 0
+l257: calc 212000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 2 tag 0
+l259: recv 174764b from 0 tag 0
+l260: calc 212000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 2 tag 0
+l262: recv 174764b from 0 tag 0
+l263: calc 228000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 2 tag 1
+l265: recv 174764b from 0 tag 1
+l266: calc 234000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 2 tag 1
+l268: recv 174764b from 0 tag 1
+l269: calc 1000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 2 tag 1
+l271: recv 174764b from 0 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 2 tag 1
+l274: recv 174764b from 0 tag 1
+l275: calc 1000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 2 tag 1
+l277: recv 174764b from 0 tag 1
+l278: calc 1000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 2 tag 0
+l280: recv 174764b from 0 tag 0
+l281: calc 81000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 2 tag 0
+l283: recv 174764b from 0 tag 0
+l284: calc 228000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 2 tag 0
+l286: recv 174764b from 0 tag 0
+l287: calc 232000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 2 tag 0
+l289: recv 174764b from 0 tag 0
+l290: calc 232000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 2 tag 0
+l292: recv 174764b from 0 tag 0
+l293: calc 233000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 2 tag 1
+l295: recv 174764b from 0 tag 1
+l296: calc 247000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 2 tag 1
+l298: recv 174764b from 0 tag 1
+l299: calc 1000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 2 tag 1
+l301: recv 174764b from 0 tag 1
+l302: calc 1000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 2 tag 1
+l304: recv 174764b from 0 tag 1
+l305: calc 1000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 2 tag 1
+l307: recv 174764b from 0 tag 1
+l308: calc 1000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 2 tag 1000001
+l310: recv 1b from 0 tag 1000001
+l311: send 1b to 3 tag 1000001
+l311 requires l310
+l312: recv 1b from 5 tag 1000001
+l313: send 1b to 5 tag 1000001
+l313 requires l312
+l314: recv 1b from 3 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 2000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: recv 1048584b from 0 tag 1000002
+l318: send 1048584b to 3 tag 1000002
+l318 requires l317
+l319: recv 1048584b from 3 tag 1000002
+l320: send 1048584b to 4 tag 1000002
+l320 requires l319
+l321: recv 1048584b from 4 tag 1000002
+l322: send 1048584b to 0 tag 1000002
+l322 requires l321
+l323: calc 0
+l323 requires l318
+l323 requires l320
+l323 requires l322
+l324: calc 1124000
+l317 requires l324
+l319 requires l324
+l321 requires l324
+l324 requires l315
+l325: send 4b to 0 tag 1000003
+l326: recv 4b from 3 tag 1000003
+l325 requires l326
+l327: recv 4b from 5 tag 1000003
+l325 requires l327
+l328: calc 0
+l328 requires l325
+l329: calc 882000
+l326 requires l329
+l327 requires l329
+l329 requires l323
+l330: calc 1553000
+l330 requires l328
+}
+
+rank 2 {
+l1: send 1b to 3 tag 1000000
+l2: recv 1b from 1 tag 1000000
+l3: send 1b to 4 tag 1000000
+l3 requires l2
+l4: recv 1b from 0 tag 1000000
+l5: send 1b to 0 tag 1000000
+l5 requires l4
+l6: recv 1b from 4 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1405000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 3 tag 0
+l10: recv 174764b from 1 tag 0
+l11: calc 286000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 3 tag 0
+l13: recv 174764b from 1 tag 0
+l14: calc 222000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 3 tag 0
+l16: recv 174764b from 1 tag 0
+l17: calc 224000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 3 tag 0
+l19: recv 174764b from 1 tag 0
+l20: calc 217000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 3 tag 0
+l22: recv 174764b from 1 tag 0
+l23: calc 249000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 3 tag 1
+l25: recv 174764b from 1 tag 1
+l26: calc 220000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 3 tag 1
+l28: recv 174764b from 1 tag 1
+l29: calc 2000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 3 tag 1
+l31: recv 174764b from 1 tag 1
+l32: calc 2000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 3 tag 1
+l34: recv 174764b from 1 tag 1
+l35: calc 1000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 3 tag 1
+l37: recv 174764b from 1 tag 1
+l38: calc 2000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 3 tag 0
+l40: recv 174764b from 1 tag 0
+l41: calc 113000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 3 tag 0
+l43: recv 174764b from 1 tag 0
+l44: calc 216000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 3 tag 0
+l46: recv 174764b from 1 tag 0
+l47: calc 230000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 3 tag 0
+l49: recv 174764b from 1 tag 0
+l50: calc 235000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 3 tag 0
+l52: recv 174764b from 1 tag 0
+l53: calc 236000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 3 tag 1
+l55: recv 174764b from 1 tag 1
+l56: calc 236000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 3 tag 1
+l58: recv 174764b from 1 tag 1
+l59: calc 1000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 3 tag 1
+l61: recv 174764b from 1 tag 1
+l62: calc 1000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 3 tag 1
+l64: recv 174764b from 1 tag 1
+l65: calc 1000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 3 tag 1
+l67: recv 174764b from 1 tag 1
+l68: calc 2000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 3 tag 0
+l70: recv 174764b from 1 tag 0
+l71: calc 163000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 3 tag 0
+l73: recv 174764b from 1 tag 0
+l74: calc 225000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 3 tag 0
+l76: recv 174764b from 1 tag 0
+l77: calc 233000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 3 tag 0
+l79: recv 174764b from 1 tag 0
+l80: calc 235000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 3 tag 0
+l82: recv 174764b from 1 tag 0
+l83: calc 236000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 3 tag 1
+l85: recv 174764b from 1 tag 1
+l86: calc 219000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 3 tag 1
+l88: recv 174764b from 1 tag 1
+l89: calc 2000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 3 tag 1
+l91: recv 174764b from 1 tag 1
+l92: calc 2000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 3 tag 1
+l94: recv 174764b from 1 tag 1
+l95: calc 2000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 3 tag 1
+l97: recv 174764b from 1 tag 1
+l98: calc 2000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 3 tag 0
+l100: recv 174764b from 1 tag 0
+l101: calc 164000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 3 tag 0
+l103: recv 174764b from 1 tag 0
+l104: calc 229000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 3 tag 0
+l106: recv 174764b from 1 tag 0
+l107: calc 235000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 3 tag 0
+l109: recv 174764b from 1 tag 0
+l110: calc 385000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 3 tag 0
+l112: recv 174764b from 1 tag 0
+l113: calc 236000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 3 tag 1
+l115: recv 174764b from 1 tag 1
+l116: calc 235000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 3 tag 1
+l118: recv 174764b from 1 tag 1
+l119: calc 1000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 3 tag 1
+l121: recv 174764b from 1 tag 1
+l122: calc 3000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 3 tag 1
+l124: recv 174764b from 1 tag 1
+l125: calc 1000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 3 tag 1
+l127: recv 174764b from 1 tag 1
+l128: calc 1000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 3 tag 0
+l130: recv 174764b from 1 tag 0
+l131: calc 139000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 3 tag 0
+l133: recv 174764b from 1 tag 0
+l134: calc 218000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 3 tag 0
+l136: recv 174764b from 1 tag 0
+l137: calc 213000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 3 tag 0
+l139: recv 174764b from 1 tag 0
+l140: calc 213000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 3 tag 0
+l142: recv 174764b from 1 tag 0
+l143: calc 218000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 3 tag 1
+l145: recv 174764b from 1 tag 1
+l146: calc 218000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 3 tag 1
+l148: recv 174764b from 1 tag 1
+l149: calc 1000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 3 tag 1
+l151: recv 174764b from 1 tag 1
+l152: calc 1000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 3 tag 1
+l154: recv 174764b from 1 tag 1
+l155: calc 2000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 3 tag 1
+l157: recv 174764b from 1 tag 1
+l158: calc 2000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 3 tag 0
+l160: recv 174764b from 1 tag 0
+l161: calc 98000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 3 tag 0
+l163: recv 174764b from 1 tag 0
+l164: calc 214000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 3 tag 0
+l166: recv 174764b from 1 tag 0
+l167: calc 213000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 3 tag 0
+l169: recv 174764b from 1 tag 0
+l170: calc 215000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 3 tag 0
+l172: recv 174764b from 1 tag 0
+l173: calc 235000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 3 tag 1
+l175: recv 174764b from 1 tag 1
+l176: calc 238000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 3 tag 1
+l178: recv 174764b from 1 tag 1
+l179: calc 2000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 3 tag 1
+l181: recv 174764b from 1 tag 1
+l182: calc 1000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 3 tag 1
+l184: recv 174764b from 1 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 3 tag 1
+l187: recv 174764b from 1 tag 1
+l188: calc 1000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 3 tag 0
+l190: recv 174764b from 1 tag 0
+l191: calc 95000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 3 tag 0
+l193: recv 174764b from 1 tag 0
+l194: calc 230000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 3 tag 0
+l196: recv 174764b from 1 tag 0
+l197: calc 232000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 3 tag 0
+l199: recv 174764b from 1 tag 0
+l200: calc 233000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 3 tag 0
+l202: recv 174764b from 1 tag 0
+l203: calc 235000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 3 tag 1
+l205: recv 174764b from 1 tag 1
+l206: calc 236000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 3 tag 1
+l208: recv 174764b from 1 tag 1
+l209: calc 1000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 3 tag 1
+l211: recv 174764b from 1 tag 1
+l212: calc 1000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 3 tag 1
+l214: recv 174764b from 1 tag 1
+l215: calc 2000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 3 tag 1
+l217: recv 174764b from 1 tag 1
+l218: calc 2000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 3 tag 0
+l220: recv 174764b from 1 tag 0
+l221: calc 99000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 3 tag 0
+l223: recv 174764b from 1 tag 0
+l224: calc 224000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 3 tag 0
+l226: recv 174764b from 1 tag 0
+l227: calc 228000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 3 tag 0
+l229: recv 174764b from 1 tag 0
+l230: calc 234000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 3 tag 0
+l232: recv 174764b from 1 tag 0
+l233: calc 235000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 3 tag 1
+l235: recv 174764b from 1 tag 1
+l236: calc 344000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 3 tag 1
+l238: recv 174764b from 1 tag 1
+l239: calc 2000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 3 tag 1
+l241: recv 174764b from 1 tag 1
+l242: calc 2000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 3 tag 1
+l244: recv 174764b from 1 tag 1
+l245: calc 2000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 3 tag 1
+l247: recv 174764b from 1 tag 1
+l248: calc 1000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 3 tag 0
+l250: recv 174764b from 1 tag 0
+l251: calc 131000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 3 tag 0
+l253: recv 174764b from 1 tag 0
+l254: calc 218000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 3 tag 0
+l256: recv 174764b from 1 tag 0
+l257: calc 216000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 3 tag 0
+l259: recv 174764b from 1 tag 0
+l260: calc 217000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 3 tag 0
+l262: recv 174764b from 1 tag 0
+l263: calc 234000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 3 tag 1
+l265: recv 174764b from 1 tag 1
+l266: calc 234000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 3 tag 1
+l268: recv 174764b from 1 tag 1
+l269: calc 1000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 3 tag 1
+l271: recv 174764b from 1 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 3 tag 1
+l274: recv 174764b from 1 tag 1
+l275: calc 2000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 3 tag 1
+l277: recv 174764b from 1 tag 1
+l278: calc 2000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 3 tag 0
+l280: recv 174764b from 1 tag 0
+l281: calc 107000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 3 tag 0
+l283: recv 174764b from 1 tag 0
+l284: calc 228000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 3 tag 0
+l286: recv 174764b from 1 tag 0
+l287: calc 233000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 3 tag 0
+l289: recv 174764b from 1 tag 0
+l290: calc 233000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 3 tag 0
+l292: recv 174764b from 1 tag 0
+l293: calc 235000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 3 tag 1
+l295: recv 174764b from 1 tag 1
+l296: calc 236000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 3 tag 1
+l298: recv 174764b from 1 tag 1
+l299: calc 2000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 3 tag 1
+l301: recv 174764b from 1 tag 1
+l302: calc 2000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 3 tag 1
+l304: recv 174764b from 1 tag 1
+l305: calc 1000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 3 tag 1
+l307: recv 174764b from 1 tag 1
+l308: calc 1000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 3 tag 1000001
+l310: recv 1b from 1 tag 1000001
+l311: send 1b to 4 tag 1000001
+l311 requires l310
+l312: recv 1b from 0 tag 1000001
+l313: send 1b to 0 tag 1000001
+l313 requires l312
+l314: recv 1b from 4 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 2000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: send 1048584b to 3 tag 1000002
+l318: recv 1048584b from 3 tag 1000002
+l319: calc 0
+l319 requires l317
+l319 requires l318
+l320: calc 1252000
+l317 requires l320
+l318 requires l320
+l320 requires l315
+l321: send 4b to 0 tag 1000003
+l322: calc 0
+l322 requires l321
+l323: calc 1225000
+l321 requires l323
+l323 requires l319
+l324: calc 1694000
+l324 requires l322
+}
+
+rank 3 {
+l1: send 1b to 4 tag 1000000
+l2: recv 1b from 2 tag 1000000
+l3: send 1b to 5 tag 1000000
+l3 requires l2
+l4: recv 1b from 1 tag 1000000
+l5: send 1b to 1 tag 1000000
+l5 requires l4
+l6: recv 1b from 5 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1314000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 4 tag 0
+l10: recv 174764b from 2 tag 0
+l11: calc 286000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 4 tag 0
+l13: recv 174764b from 2 tag 0
+l14: calc 220000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 4 tag 0
+l16: recv 174764b from 2 tag 0
+l17: calc 229000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 4 tag 0
+l19: recv 174764b from 2 tag 0
+l20: calc 217000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 4 tag 0
+l22: recv 174764b from 2 tag 0
+l23: calc 220000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 4 tag 1
+l25: recv 174764b from 2 tag 1
+l26: calc 236000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 4 tag 1
+l28: recv 174764b from 2 tag 1
+l29: calc 1000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 4 tag 1
+l31: recv 174764b from 2 tag 1
+l32: calc 1000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 4 tag 1
+l34: recv 174764b from 2 tag 1
+l35: calc 2000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 4 tag 1
+l37: recv 174764b from 2 tag 1
+l38: calc 1000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 4 tag 0
+l40: recv 174764b from 2 tag 0
+l41: calc 112000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 4 tag 0
+l43: recv 174764b from 2 tag 0
+l44: calc 216000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 4 tag 0
+l46: recv 174764b from 2 tag 0
+l47: calc 218000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 4 tag 0
+l49: recv 174764b from 2 tag 0
+l50: calc 220000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 4 tag 0
+l52: recv 174764b from 2 tag 0
+l53: calc 236000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 4 tag 1
+l55: recv 174764b from 2 tag 1
+l56: calc 233000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 4 tag 1
+l58: recv 174764b from 2 tag 1
+l59: calc 1000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 4 tag 1
+l61: recv 174764b from 2 tag 1
+l62: calc 2000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 4 tag 1
+l64: recv 174764b from 2 tag 1
+l65: calc 1000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 4 tag 1
+l67: recv 174764b from 2 tag 1
+l68: calc 1000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 4 tag 0
+l70: recv 174764b from 2 tag 0
+l71: calc 103000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 4 tag 0
+l73: recv 174764b from 2 tag 0
+l74: calc 216000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 4 tag 0
+l76: recv 174764b from 2 tag 0
+l77: calc 235000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 4 tag 0
+l79: recv 174764b from 2 tag 0
+l80: calc 233000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 4 tag 0
+l82: recv 174764b from 2 tag 0
+l83: calc 234000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 4 tag 1
+l85: recv 174764b from 2 tag 1
+l86: calc 233000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 4 tag 1
+l88: recv 174764b from 2 tag 1
+l89: calc 1000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 4 tag 1
+l91: recv 174764b from 2 tag 1
+l92: calc 1000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 4 tag 1
+l94: recv 174764b from 2 tag 1
+l95: calc 1000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 4 tag 1
+l97: recv 174764b from 2 tag 1
+l98: calc 1000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 4 tag 0
+l100: recv 174764b from 2 tag 0
+l101: calc 113000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 4 tag 0
+l103: recv 174764b from 2 tag 0
+l104: calc 216000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 4 tag 0
+l106: recv 174764b from 2 tag 0
+l107: calc 220000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 4 tag 0
+l109: recv 174764b from 2 tag 0
+l110: calc 217000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 4 tag 0
+l112: recv 174764b from 2 tag 0
+l113: calc 232000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 4 tag 1
+l115: recv 174764b from 2 tag 1
+l116: calc 236000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 4 tag 1
+l118: recv 174764b from 2 tag 1
+l119: calc 1000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 4 tag 1
+l121: recv 174764b from 2 tag 1
+l122: calc 1000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 4 tag 1
+l124: recv 174764b from 2 tag 1
+l125: calc 1000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 4 tag 1
+l127: recv 174764b from 2 tag 1
+l128: calc 2000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 4 tag 0
+l130: recv 174764b from 2 tag 0
+l131: calc 113000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 4 tag 0
+l133: recv 174764b from 2 tag 0
+l134: calc 227000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 4 tag 0
+l136: recv 174764b from 2 tag 0
+l137: calc 235000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 4 tag 0
+l139: recv 174764b from 2 tag 0
+l140: calc 233000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 4 tag 0
+l142: recv 174764b from 2 tag 0
+l143: calc 242000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 4 tag 1
+l145: recv 174764b from 2 tag 1
+l146: calc 235000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 4 tag 1
+l148: recv 174764b from 2 tag 1
+l149: calc 1000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 4 tag 1
+l151: recv 174764b from 2 tag 1
+l152: calc 1000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 4 tag 1
+l154: recv 174764b from 2 tag 1
+l155: calc 2000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 4 tag 1
+l157: recv 174764b from 2 tag 1
+l158: calc 1000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 4 tag 0
+l160: recv 174764b from 2 tag 0
+l161: calc 101000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 4 tag 0
+l163: recv 174764b from 2 tag 0
+l164: calc 214000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 4 tag 0
+l166: recv 174764b from 2 tag 0
+l167: calc 216000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 4 tag 0
+l169: recv 174764b from 2 tag 0
+l170: calc 214000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 4 tag 0
+l172: recv 174764b from 2 tag 0
+l173: calc 216000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 4 tag 1
+l175: recv 174764b from 2 tag 1
+l176: calc 217000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 4 tag 1
+l178: recv 174764b from 2 tag 1
+l179: calc 1000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 4 tag 1
+l181: recv 174764b from 2 tag 1
+l182: calc 2000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 4 tag 1
+l184: recv 174764b from 2 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 4 tag 1
+l187: recv 174764b from 2 tag 1
+l188: calc 1000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 4 tag 0
+l190: recv 174764b from 2 tag 0
+l191: calc 95000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 4 tag 0
+l193: recv 174764b from 2 tag 0
+l194: calc 214000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 4 tag 0
+l196: recv 174764b from 2 tag 0
+l197: calc 216000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 4 tag 0
+l199: recv 174764b from 2 tag 0
+l200: calc 224000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 4 tag 0
+l202: recv 174764b from 2 tag 0
+l203: calc 235000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 4 tag 1
+l205: recv 174764b from 2 tag 1
+l206: calc 234000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 4 tag 1
+l208: recv 174764b from 2 tag 1
+l209: calc 1000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 4 tag 1
+l211: recv 174764b from 2 tag 1
+l212: calc 2000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 4 tag 1
+l214: recv 174764b from 2 tag 1
+l215: calc 2000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 4 tag 1
+l217: recv 174764b from 2 tag 1
+l218: calc 1000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 4 tag 0
+l220: recv 174764b from 2 tag 0
+l221: calc 96000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 4 tag 0
+l223: recv 174764b from 2 tag 0
+l224: calc 225000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 4 tag 0
+l226: recv 174764b from 2 tag 0
+l227: calc 234000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 4 tag 0
+l229: recv 174764b from 2 tag 0
+l230: calc 234000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 4 tag 0
+l232: recv 174764b from 2 tag 0
+l233: calc 237000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 4 tag 1
+l235: recv 174764b from 2 tag 1
+l236: calc 233000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 4 tag 1
+l238: recv 174764b from 2 tag 1
+l239: calc 2000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 4 tag 1
+l241: recv 174764b from 2 tag 1
+l242: calc 1000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 4 tag 1
+l244: recv 174764b from 2 tag 1
+l245: calc 1000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 4 tag 1
+l247: recv 174764b from 2 tag 1
+l248: calc 1000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 4 tag 0
+l250: recv 174764b from 2 tag 0
+l251: calc 102000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 4 tag 0
+l253: recv 174764b from 2 tag 0
+l254: calc 230000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 4 tag 0
+l256: recv 174764b from 2 tag 0
+l257: calc 235000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 4 tag 0
+l259: recv 174764b from 2 tag 0
+l260: calc 233000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 4 tag 0
+l262: recv 174764b from 2 tag 0
+l263: calc 245000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 4 tag 1
+l265: recv 174764b from 2 tag 1
+l266: calc 234000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 4 tag 1
+l268: recv 174764b from 2 tag 1
+l269: calc 1000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 4 tag 1
+l271: recv 174764b from 2 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 4 tag 1
+l274: recv 174764b from 2 tag 1
+l275: calc 1000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 4 tag 1
+l277: recv 174764b from 2 tag 1
+l278: calc 1000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 4 tag 0
+l280: recv 174764b from 2 tag 0
+l281: calc 96000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 4 tag 0
+l283: recv 174764b from 2 tag 0
+l284: calc 216000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 4 tag 0
+l286: recv 174764b from 2 tag 0
+l287: calc 216000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 4 tag 0
+l289: recv 174764b from 2 tag 0
+l290: calc 212000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 4 tag 0
+l292: recv 174764b from 2 tag 0
+l293: calc 218000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 4 tag 1
+l295: recv 174764b from 2 tag 1
+l296: calc 217000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 4 tag 1
+l298: recv 174764b from 2 tag 1
+l299: calc 1000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 4 tag 1
+l301: recv 174764b from 2 tag 1
+l302: calc 1000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 4 tag 1
+l304: recv 174764b from 2 tag 1
+l305: calc 1000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 4 tag 1
+l307: recv 174764b from 2 tag 1
+l308: calc 1000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 4 tag 1000001
+l310: recv 1b from 2 tag 1000001
+l311: send 1b to 5 tag 1000001
+l311 requires l310
+l312: recv 1b from 1 tag 1000001
+l313: send 1b to 1 tag 1000001
+l313 requires l312
+l314: recv 1b from 5 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 1000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: recv 1048584b from 2 tag 1000002
+l318: send 1048584b to 1 tag 1000002
+l318 requires l317
+l319: recv 1048584b from 1 tag 1000002
+l320: send 1048584b to 5 tag 1000002
+l320 requires l319
+l321: recv 1048584b from 5 tag 1000002
+l322: send 1048584b to 2 tag 1000002
+l322 requires l321
+l323: calc 0
+l323 requires l318
+l323 requires l320
+l323 requires l322
+l324: calc 1366000
+l317 requires l324
+l319 requires l324
+l321 requires l324
+l324 requires l315
+l325: send 4b to 1 tag 1000003
+l326: calc 0
+l326 requires l325
+l327: calc 884000
+l325 requires l327
+l327 requires l323
+l328: calc 1804000
+l328 requires l326
+}
+
+rank 4 {
+l1: send 1b to 5 tag 1000000
+l2: recv 1b from 3 tag 1000000
+l3: send 1b to 0 tag 1000000
+l3 requires l2
+l4: recv 1b from 2 tag 1000000
+l5: send 1b to 2 tag 1000000
+l5 requires l4
+l6: recv 1b from 0 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1400000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 5 tag 0
+l10: recv 174764b from 3 tag 0
+l11: calc 278000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 5 tag 0
+l13: recv 174764b from 3 tag 0
+l14: calc 227000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 5 tag 0
+l16: recv 174764b from 3 tag 0
+l17: calc 219000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 5 tag 0
+l19: recv 174764b from 3 tag 0
+l20: calc 226000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 5 tag 0
+l22: recv 174764b from 3 tag 0
+l23: calc 239000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 5 tag 1
+l25: recv 174764b from 3 tag 1
+l26: calc 237000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 5 tag 1
+l28: recv 174764b from 3 tag 1
+l29: calc 2000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 5 tag 1
+l31: recv 174764b from 3 tag 1
+l32: calc 1000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 5 tag 1
+l34: recv 174764b from 3 tag 1
+l35: calc 1000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 5 tag 1
+l37: recv 174764b from 3 tag 1
+l38: calc 2000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 5 tag 0
+l40: recv 174764b from 3 tag 0
+l41: calc 118000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 5 tag 0
+l43: recv 174764b from 3 tag 0
+l44: calc 217000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 5 tag 0
+l46: recv 174764b from 3 tag 0
+l47: calc 216000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 5 tag 0
+l49: recv 174764b from 3 tag 0
+l50: calc 222000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 5 tag 0
+l52: recv 174764b from 3 tag 0
+l53: calc 219000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 5 tag 1
+l55: recv 174764b from 3 tag 1
+l56: calc 218000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 5 tag 1
+l58: recv 174764b from 3 tag 1
+l59: calc 2000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 5 tag 1
+l61: recv 174764b from 3 tag 1
+l62: calc 7000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 5 tag 1
+l64: recv 174764b from 3 tag 1
+l65: calc 1000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 5 tag 1
+l67: recv 174764b from 3 tag 1
+l68: calc 2000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 5 tag 0
+l70: recv 174764b from 3 tag 0
+l71: calc 95000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 5 tag 0
+l73: recv 174764b from 3 tag 0
+l74: calc 222000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 5 tag 0
+l76: recv 174764b from 3 tag 0
+l77: calc 236000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 5 tag 0
+l79: recv 174764b from 3 tag 0
+l80: calc 236000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 5 tag 0
+l82: recv 174764b from 3 tag 0
+l83: calc 333000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 5 tag 1
+l85: recv 174764b from 3 tag 1
+l86: calc 237000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 5 tag 1
+l88: recv 174764b from 3 tag 1
+l89: calc 1000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 5 tag 1
+l91: recv 174764b from 3 tag 1
+l92: calc 2000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 5 tag 1
+l94: recv 174764b from 3 tag 1
+l95: calc 3000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 5 tag 1
+l97: recv 174764b from 3 tag 1
+l98: calc 2000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 5 tag 0
+l100: recv 174764b from 3 tag 0
+l101: calc 151000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 5 tag 0
+l103: recv 174764b from 3 tag 0
+l104: calc 250000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 5 tag 0
+l106: recv 174764b from 3 tag 0
+l107: calc 223000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 5 tag 0
+l109: recv 174764b from 3 tag 0
+l110: calc 236000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 5 tag 0
+l112: recv 174764b from 3 tag 0
+l113: calc 265000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 5 tag 1
+l115: recv 174764b from 3 tag 1
+l116: calc 374000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 5 tag 1
+l118: recv 174764b from 3 tag 1
+l119: calc 2000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 5 tag 1
+l121: recv 174764b from 3 tag 1
+l122: calc 1000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 5 tag 1
+l124: recv 174764b from 3 tag 1
+l125: calc 1000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 5 tag 1
+l127: recv 174764b from 3 tag 1
+l128: calc 1000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 5 tag 0
+l130: recv 174764b from 3 tag 0
+l131: calc 130000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 5 tag 0
+l133: recv 174764b from 3 tag 0
+l134: calc 218000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 5 tag 0
+l136: recv 174764b from 3 tag 0
+l137: calc 217000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 5 tag 0
+l139: recv 174764b from 3 tag 0
+l140: calc 215000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 5 tag 0
+l142: recv 174764b from 3 tag 0
+l143: calc 218000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 5 tag 1
+l145: recv 174764b from 3 tag 1
+l146: calc 225000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 5 tag 1
+l148: recv 174764b from 3 tag 1
+l149: calc 1000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 5 tag 1
+l151: recv 174764b from 3 tag 1
+l152: calc 1000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 5 tag 1
+l154: recv 174764b from 3 tag 1
+l155: calc 1000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 5 tag 1
+l157: recv 174764b from 3 tag 1
+l158: calc 1000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 5 tag 0
+l160: recv 174764b from 3 tag 0
+l161: calc 109000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 5 tag 0
+l163: recv 174764b from 3 tag 0
+l164: calc 213000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 5 tag 0
+l166: recv 174764b from 3 tag 0
+l167: calc 227000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 5 tag 0
+l169: recv 174764b from 3 tag 0
+l170: calc 235000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 5 tag 0
+l172: recv 174764b from 3 tag 0
+l173: calc 235000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 5 tag 1
+l175: recv 174764b from 3 tag 1
+l176: calc 233000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 5 tag 1
+l178: recv 174764b from 3 tag 1
+l179: calc 1000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 5 tag 1
+l181: recv 174764b from 3 tag 1
+l182: calc 1000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 5 tag 1
+l184: recv 174764b from 3 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 5 tag 1
+l187: recv 174764b from 3 tag 1
+l188: calc 1000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 5 tag 0
+l190: recv 174764b from 3 tag 0
+l191: calc 90000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 5 tag 0
+l193: recv 174764b from 3 tag 0
+l194: calc 215000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 5 tag 0
+l196: recv 174764b from 3 tag 0
+l197: calc 212000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 5 tag 0
+l199: recv 174764b from 3 tag 0
+l200: calc 216000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 5 tag 0
+l202: recv 174764b from 3 tag 0
+l203: calc 231000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 5 tag 1
+l205: recv 174764b from 3 tag 1
+l206: calc 277000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 5 tag 1
+l208: recv 174764b from 3 tag 1
+l209: calc 2000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 5 tag 1
+l211: recv 174764b from 3 tag 1
+l212: calc 2000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 5 tag 1
+l214: recv 174764b from 3 tag 1
+l215: calc 2000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 5 tag 1
+l217: recv 174764b from 3 tag 1
+l218: calc 2000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 5 tag 0
+l220: recv 174764b from 3 tag 0
+l221: calc 130000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 5 tag 0
+l223: recv 174764b from 3 tag 0
+l224: calc 217000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 5 tag 0
+l226: recv 174764b from 3 tag 0
+l227: calc 240000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 5 tag 0
+l229: recv 174764b from 3 tag 0
+l230: calc 218000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 5 tag 0
+l232: recv 174764b from 3 tag 0
+l233: calc 355000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 5 tag 1
+l235: recv 174764b from 3 tag 1
+l236: calc 235000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 5 tag 1
+l238: recv 174764b from 3 tag 1
+l239: calc 2000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 5 tag 1
+l241: recv 174764b from 3 tag 1
+l242: calc 2000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 5 tag 1
+l244: recv 174764b from 3 tag 1
+l245: calc 1000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 5 tag 1
+l247: recv 174764b from 3 tag 1
+l248: calc 1000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 5 tag 0
+l250: recv 174764b from 3 tag 0
+l251: calc 142000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 5 tag 0
+l253: recv 174764b from 3 tag 0
+l254: calc 217000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 5 tag 0
+l256: recv 174764b from 3 tag 0
+l257: calc 216000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 5 tag 0
+l259: recv 174764b from 3 tag 0
+l260: calc 217000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 5 tag 0
+l262: recv 174764b from 3 tag 0
+l263: calc 218000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 5 tag 1
+l265: recv 174764b from 3 tag 1
+l266: calc 219000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 5 tag 1
+l268: recv 174764b from 3 tag 1
+l269: calc 2000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 5 tag 1
+l271: recv 174764b from 3 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 5 tag 1
+l274: recv 174764b from 3 tag 1
+l275: calc 1000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 5 tag 1
+l277: recv 174764b from 3 tag 1
+l278: calc 1000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 5 tag 0
+l280: recv 174764b from 3 tag 0
+l281: calc 99000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 5 tag 0
+l283: recv 174764b from 3 tag 0
+l284: calc 217000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 5 tag 0
+l286: recv 174764b from 3 tag 0
+l287: calc 233000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 5 tag 0
+l289: recv 174764b from 3 tag 0
+l290: calc 234000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 5 tag 0
+l292: recv 174764b from 3 tag 0
+l293: calc 236000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 5 tag 1
+l295: recv 174764b from 3 tag 1
+l296: calc 234000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 5 tag 1
+l298: recv 174764b from 3 tag 1
+l299: calc 2000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 5 tag 1
+l301: recv 174764b from 3 tag 1
+l302: calc 1000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 5 tag 1
+l304: recv 174764b from 3 tag 1
+l305: calc 1000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 5 tag 1
+l307: recv 174764b from 3 tag 1
+l308: calc 1000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 5 tag 1000001
+l310: recv 1b from 3 tag 1000001
+l311: send 1b to 0 tag 1000001
+l311 requires l310
+l312: recv 1b from 2 tag 1000001
+l313: send 1b to 2 tag 1000001
+l313 requires l312
+l314: recv 1b from 0 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 1000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: send 1048584b to 5 tag 1000002
+l318: recv 1048584b from 5 tag 1000002
+l319: send 1048584b to 1 tag 1000002
+l319 requires l318
+l320: recv 1048584b from 1 tag 1000002
+l321: calc 0
+l321 requires l317
+l321 requires l319
+l321 requires l320
+l322: calc 1141000
+l317 requires l322
+l318 requires l322
+l320 requires l322
+l322 requires l315
+l323: send 4b to 0 tag 1000003
+l324: calc 0
+l324 requires l323
+l325: calc 890000
+l323 requires l325
+l325 requires l321
+l326: calc 1503000
+l326 requires l324
+}
+
+rank 5 {
+l1: send 1b to 0 tag 1000000
+l2: recv 1b from 4 tag 1000000
+l3: send 1b to 1 tag 1000000
+l3 requires l2
+l4: recv 1b from 3 tag 1000000
+l5: send 1b to 3 tag 1000000
+l5 requires l4
+l6: recv 1b from 1 tag 1000000
+l7: calc 0
+l7 requires l1
+l7 requires l3
+l7 requires l5
+l7 requires l6
+l8: calc 1379000
+l1 requires l8
+l2 requires l8
+l4 requires l8
+l6 requires l8
+l9: send 174764b to 0 tag 0
+l10: recv 174764b from 4 tag 0
+l11: calc 274000
+l9 requires l11
+l10 requires l11
+l11 requires l7
+l12: send 174764b to 0 tag 0
+l13: recv 174764b from 4 tag 0
+l14: calc 221000
+l12 requires l14
+l13 requires l14
+l14 requires l9
+l14 requires l10
+l15: send 174764b to 0 tag 0
+l16: recv 174764b from 4 tag 0
+l17: calc 230000
+l15 requires l17
+l16 requires l17
+l17 requires l12
+l17 requires l13
+l18: send 174764b to 0 tag 0
+l19: recv 174764b from 4 tag 0
+l20: calc 233000
+l18 requires l20
+l19 requires l20
+l20 requires l15
+l20 requires l16
+l21: send 174764b to 0 tag 0
+l22: recv 174764b from 4 tag 0
+l23: calc 242000
+l21 requires l23
+l22 requires l23
+l23 requires l18
+l23 requires l19
+l24: send 174764b to 0 tag 1
+l25: recv 174764b from 4 tag 1
+l26: calc 218000
+l24 requires l26
+l25 requires l26
+l26 requires l21
+l26 requires l22
+l27: send 174764b to 0 tag 1
+l28: recv 174764b from 4 tag 1
+l29: calc 1000
+l27 requires l29
+l28 requires l29
+l29 requires l24
+l29 requires l25
+l30: send 174764b to 0 tag 1
+l31: recv 174764b from 4 tag 1
+l32: calc 1000
+l30 requires l32
+l31 requires l32
+l32 requires l27
+l32 requires l28
+l33: send 174764b to 0 tag 1
+l34: recv 174764b from 4 tag 1
+l35: calc 2000
+l33 requires l35
+l34 requires l35
+l35 requires l30
+l35 requires l31
+l36: send 174764b to 0 tag 1
+l37: recv 174764b from 4 tag 1
+l38: calc 1000
+l36 requires l38
+l37 requires l38
+l38 requires l33
+l38 requires l34
+l39: send 174764b to 0 tag 0
+l40: recv 174764b from 4 tag 0
+l41: calc 107000
+l39 requires l41
+l40 requires l41
+l41 requires l36
+l41 requires l37
+l42: send 174764b to 0 tag 0
+l43: recv 174764b from 4 tag 0
+l44: calc 234000
+l42 requires l44
+l43 requires l44
+l44 requires l39
+l44 requires l40
+l45: send 174764b to 0 tag 0
+l46: recv 174764b from 4 tag 0
+l47: calc 214000
+l45 requires l47
+l46 requires l47
+l47 requires l42
+l47 requires l43
+l48: send 174764b to 0 tag 0
+l49: recv 174764b from 4 tag 0
+l50: calc 213000
+l48 requires l50
+l49 requires l50
+l50 requires l45
+l50 requires l46
+l51: send 174764b to 0 tag 0
+l52: recv 174764b from 4 tag 0
+l53: calc 266000
+l51 requires l53
+l52 requires l53
+l53 requires l48
+l53 requires l49
+l54: send 174764b to 0 tag 1
+l55: recv 174764b from 4 tag 1
+l56: calc 223000
+l54 requires l56
+l55 requires l56
+l56 requires l51
+l56 requires l52
+l57: send 174764b to 0 tag 1
+l58: recv 174764b from 4 tag 1
+l59: calc 2000
+l57 requires l59
+l58 requires l59
+l59 requires l54
+l59 requires l55
+l60: send 174764b to 0 tag 1
+l61: recv 174764b from 4 tag 1
+l62: calc 1000
+l60 requires l62
+l61 requires l62
+l62 requires l57
+l62 requires l58
+l63: send 174764b to 0 tag 1
+l64: recv 174764b from 4 tag 1
+l65: calc 1000
+l63 requires l65
+l64 requires l65
+l65 requires l60
+l65 requires l61
+l66: send 174764b to 0 tag 1
+l67: recv 174764b from 4 tag 1
+l68: calc 1000
+l66 requires l68
+l67 requires l68
+l68 requires l63
+l68 requires l64
+l69: send 174764b to 0 tag 0
+l70: recv 174764b from 4 tag 0
+l71: calc 107000
+l69 requires l71
+l70 requires l71
+l71 requires l66
+l71 requires l67
+l72: send 174764b to 0 tag 0
+l73: recv 174764b from 4 tag 0
+l74: calc 222000
+l72 requires l74
+l73 requires l74
+l74 requires l69
+l74 requires l70
+l75: send 174764b to 0 tag 0
+l76: recv 174764b from 4 tag 0
+l77: calc 232000
+l75 requires l77
+l76 requires l77
+l77 requires l72
+l77 requires l73
+l78: send 174764b to 0 tag 0
+l79: recv 174764b from 4 tag 0
+l80: calc 232000
+l78 requires l80
+l79 requires l80
+l80 requires l75
+l80 requires l76
+l81: send 174764b to 0 tag 0
+l82: recv 174764b from 4 tag 0
+l83: calc 242000
+l81 requires l83
+l82 requires l83
+l83 requires l78
+l83 requires l79
+l84: send 174764b to 0 tag 1
+l85: recv 174764b from 4 tag 1
+l86: calc 241000
+l84 requires l86
+l85 requires l86
+l86 requires l81
+l86 requires l82
+l87: send 174764b to 0 tag 1
+l88: recv 174764b from 4 tag 1
+l89: calc 1000
+l87 requires l89
+l88 requires l89
+l89 requires l84
+l89 requires l85
+l90: send 174764b to 0 tag 1
+l91: recv 174764b from 4 tag 1
+l92: calc 1000
+l90 requires l92
+l91 requires l92
+l92 requires l87
+l92 requires l88
+l93: send 174764b to 0 tag 1
+l94: recv 174764b from 4 tag 1
+l95: calc 1000
+l93 requires l95
+l94 requires l95
+l95 requires l90
+l95 requires l91
+l96: send 174764b to 0 tag 1
+l97: recv 174764b from 4 tag 1
+l98: calc 1000
+l96 requires l98
+l97 requires l98
+l98 requires l93
+l98 requires l94
+l99: send 174764b to 0 tag 0
+l100: recv 174764b from 4 tag 0
+l101: calc 99000
+l99 requires l101
+l100 requires l101
+l101 requires l96
+l101 requires l97
+l102: send 174764b to 0 tag 0
+l103: recv 174764b from 4 tag 0
+l104: calc 215000
+l102 requires l104
+l103 requires l104
+l104 requires l99
+l104 requires l100
+l105: send 174764b to 0 tag 0
+l106: recv 174764b from 4 tag 0
+l107: calc 213000
+l105 requires l107
+l106 requires l107
+l107 requires l102
+l107 requires l103
+l108: send 174764b to 0 tag 0
+l109: recv 174764b from 4 tag 0
+l110: calc 216000
+l108 requires l110
+l109 requires l110
+l110 requires l105
+l110 requires l106
+l111: send 174764b to 0 tag 0
+l112: recv 174764b from 4 tag 0
+l113: calc 218000
+l111 requires l113
+l112 requires l113
+l113 requires l108
+l113 requires l109
+l114: send 174764b to 0 tag 1
+l115: recv 174764b from 4 tag 1
+l116: calc 218000
+l114 requires l116
+l115 requires l116
+l116 requires l111
+l116 requires l112
+l117: send 174764b to 0 tag 1
+l118: recv 174764b from 4 tag 1
+l119: calc 1000
+l117 requires l119
+l118 requires l119
+l119 requires l114
+l119 requires l115
+l120: send 174764b to 0 tag 1
+l121: recv 174764b from 4 tag 1
+l122: calc 1000
+l120 requires l122
+l121 requires l122
+l122 requires l117
+l122 requires l118
+l123: send 174764b to 0 tag 1
+l124: recv 174764b from 4 tag 1
+l125: calc 2000
+l123 requires l125
+l124 requires l125
+l125 requires l120
+l125 requires l121
+l126: send 174764b to 0 tag 1
+l127: recv 174764b from 4 tag 1
+l128: calc 1000
+l126 requires l128
+l127 requires l128
+l128 requires l123
+l128 requires l124
+l129: send 174764b to 0 tag 0
+l130: recv 174764b from 4 tag 0
+l131: calc 113000
+l129 requires l131
+l130 requires l131
+l131 requires l126
+l131 requires l127
+l132: send 174764b to 0 tag 0
+l133: recv 174764b from 4 tag 0
+l134: calc 216000
+l132 requires l134
+l133 requires l134
+l134 requires l129
+l134 requires l130
+l135: send 174764b to 0 tag 0
+l136: recv 174764b from 4 tag 0
+l137: calc 221000
+l135 requires l137
+l136 requires l137
+l137 requires l132
+l137 requires l133
+l138: send 174764b to 0 tag 0
+l139: recv 174764b from 4 tag 0
+l140: calc 232000
+l138 requires l140
+l139 requires l140
+l140 requires l135
+l140 requires l136
+l141: send 174764b to 0 tag 0
+l142: recv 174764b from 4 tag 0
+l143: calc 236000
+l141 requires l143
+l142 requires l143
+l143 requires l138
+l143 requires l139
+l144: send 174764b to 0 tag 1
+l145: recv 174764b from 4 tag 1
+l146: calc 235000
+l144 requires l146
+l145 requires l146
+l146 requires l141
+l146 requires l142
+l147: send 174764b to 0 tag 1
+l148: recv 174764b from 4 tag 1
+l149: calc 1000
+l147 requires l149
+l148 requires l149
+l149 requires l144
+l149 requires l145
+l150: send 174764b to 0 tag 1
+l151: recv 174764b from 4 tag 1
+l152: calc 2000
+l150 requires l152
+l151 requires l152
+l152 requires l147
+l152 requires l148
+l153: send 174764b to 0 tag 1
+l154: recv 174764b from 4 tag 1
+l155: calc 1000
+l153 requires l155
+l154 requires l155
+l155 requires l150
+l155 requires l151
+l156: send 174764b to 0 tag 1
+l157: recv 174764b from 4 tag 1
+l158: calc 1000
+l156 requires l158
+l157 requires l158
+l158 requires l153
+l158 requires l154
+l159: send 174764b to 0 tag 0
+l160: recv 174764b from 4 tag 0
+l161: calc 96000
+l159 requires l161
+l160 requires l161
+l161 requires l156
+l161 requires l157
+l162: send 174764b to 0 tag 0
+l163: recv 174764b from 4 tag 0
+l164: calc 216000
+l162 requires l164
+l163 requires l164
+l164 requires l159
+l164 requires l160
+l165: send 174764b to 0 tag 0
+l166: recv 174764b from 4 tag 0
+l167: calc 215000
+l165 requires l167
+l166 requires l167
+l167 requires l162
+l167 requires l163
+l168: send 174764b to 0 tag 0
+l169: recv 174764b from 4 tag 0
+l170: calc 213000
+l168 requires l170
+l169 requires l170
+l170 requires l165
+l170 requires l166
+l171: send 174764b to 0 tag 0
+l172: recv 174764b from 4 tag 0
+l173: calc 216000
+l171 requires l173
+l172 requires l173
+l173 requires l168
+l173 requires l169
+l174: send 174764b to 0 tag 1
+l175: recv 174764b from 4 tag 1
+l176: calc 216000
+l174 requires l176
+l175 requires l176
+l176 requires l171
+l176 requires l172
+l177: send 174764b to 0 tag 1
+l178: recv 174764b from 4 tag 1
+l179: calc 1000
+l177 requires l179
+l178 requires l179
+l179 requires l174
+l179 requires l175
+l180: send 174764b to 0 tag 1
+l181: recv 174764b from 4 tag 1
+l182: calc 1000
+l180 requires l182
+l181 requires l182
+l182 requires l177
+l182 requires l178
+l183: send 174764b to 0 tag 1
+l184: recv 174764b from 4 tag 1
+l185: calc 1000
+l183 requires l185
+l184 requires l185
+l185 requires l180
+l185 requires l181
+l186: send 174764b to 0 tag 1
+l187: recv 174764b from 4 tag 1
+l188: calc 1000
+l186 requires l188
+l187 requires l188
+l188 requires l183
+l188 requires l184
+l189: send 174764b to 0 tag 0
+l190: recv 174764b from 4 tag 0
+l191: calc 90000
+l189 requires l191
+l190 requires l191
+l191 requires l186
+l191 requires l187
+l192: send 174764b to 0 tag 0
+l193: recv 174764b from 4 tag 0
+l194: calc 214000
+l192 requires l194
+l193 requires l194
+l194 requires l189
+l194 requires l190
+l195: send 174764b to 0 tag 0
+l196: recv 174764b from 4 tag 0
+l197: calc 212000
+l195 requires l197
+l196 requires l197
+l197 requires l192
+l197 requires l193
+l198: send 174764b to 0 tag 0
+l199: recv 174764b from 4 tag 0
+l200: calc 220000
+l198 requires l200
+l199 requires l200
+l200 requires l195
+l200 requires l196
+l201: send 174764b to 0 tag 0
+l202: recv 174764b from 4 tag 0
+l203: calc 236000
+l201 requires l203
+l202 requires l203
+l203 requires l198
+l203 requires l199
+l204: send 174764b to 0 tag 1
+l205: recv 174764b from 4 tag 1
+l206: calc 235000
+l204 requires l206
+l205 requires l206
+l206 requires l201
+l206 requires l202
+l207: send 174764b to 0 tag 1
+l208: recv 174764b from 4 tag 1
+l209: calc 1000
+l207 requires l209
+l208 requires l209
+l209 requires l204
+l209 requires l205
+l210: send 174764b to 0 tag 1
+l211: recv 174764b from 4 tag 1
+l212: calc 2000
+l210 requires l212
+l211 requires l212
+l212 requires l207
+l212 requires l208
+l213: send 174764b to 0 tag 1
+l214: recv 174764b from 4 tag 1
+l215: calc 1000
+l213 requires l215
+l214 requires l215
+l215 requires l210
+l215 requires l211
+l216: send 174764b to 0 tag 1
+l217: recv 174764b from 4 tag 1
+l218: calc 1000
+l216 requires l218
+l217 requires l218
+l218 requires l213
+l218 requires l214
+l219: send 174764b to 0 tag 0
+l220: recv 174764b from 4 tag 0
+l221: calc 90000
+l219 requires l221
+l220 requires l221
+l221 requires l216
+l221 requires l217
+l222: send 174764b to 0 tag 0
+l223: recv 174764b from 4 tag 0
+l224: calc 216000
+l222 requires l224
+l223 requires l224
+l224 requires l219
+l224 requires l220
+l225: send 174764b to 0 tag 0
+l226: recv 174764b from 4 tag 0
+l227: calc 211000
+l225 requires l227
+l226 requires l227
+l227 requires l222
+l227 requires l223
+l228: send 174764b to 0 tag 0
+l229: recv 174764b from 4 tag 0
+l230: calc 226000
+l228 requires l230
+l229 requires l230
+l230 requires l225
+l230 requires l226
+l231: send 174764b to 0 tag 0
+l232: recv 174764b from 4 tag 0
+l233: calc 235000
+l231 requires l233
+l232 requires l233
+l233 requires l228
+l233 requires l229
+l234: send 174764b to 0 tag 1
+l235: recv 174764b from 4 tag 1
+l236: calc 236000
+l234 requires l236
+l235 requires l236
+l236 requires l231
+l236 requires l232
+l237: send 174764b to 0 tag 1
+l238: recv 174764b from 4 tag 1
+l239: calc 2000
+l237 requires l239
+l238 requires l239
+l239 requires l234
+l239 requires l235
+l240: send 174764b to 0 tag 1
+l241: recv 174764b from 4 tag 1
+l242: calc 2000
+l240 requires l242
+l241 requires l242
+l242 requires l237
+l242 requires l238
+l243: send 174764b to 0 tag 1
+l244: recv 174764b from 4 tag 1
+l245: calc 1000
+l243 requires l245
+l244 requires l245
+l245 requires l240
+l245 requires l241
+l246: send 174764b to 0 tag 1
+l247: recv 174764b from 4 tag 1
+l248: calc 1000
+l246 requires l248
+l247 requires l248
+l248 requires l243
+l248 requires l244
+l249: send 174764b to 0 tag 0
+l250: recv 174764b from 4 tag 0
+l251: calc 97000
+l249 requires l251
+l250 requires l251
+l251 requires l246
+l251 requires l247
+l252: send 174764b to 0 tag 0
+l253: recv 174764b from 4 tag 0
+l254: calc 215000
+l252 requires l254
+l253 requires l254
+l254 requires l249
+l254 requires l250
+l255: send 174764b to 0 tag 0
+l256: recv 174764b from 4 tag 0
+l257: calc 228000
+l255 requires l257
+l256 requires l257
+l257 requires l252
+l257 requires l253
+l258: send 174764b to 0 tag 0
+l259: recv 174764b from 4 tag 0
+l260: calc 231000
+l258 requires l260
+l259 requires l260
+l260 requires l255
+l260 requires l256
+l261: send 174764b to 0 tag 0
+l262: recv 174764b from 4 tag 0
+l263: calc 235000
+l261 requires l263
+l262 requires l263
+l263 requires l258
+l263 requires l259
+l264: send 174764b to 0 tag 1
+l265: recv 174764b from 4 tag 1
+l266: calc 235000
+l264 requires l266
+l265 requires l266
+l266 requires l261
+l266 requires l262
+l267: send 174764b to 0 tag 1
+l268: recv 174764b from 4 tag 1
+l269: calc 1000
+l267 requires l269
+l268 requires l269
+l269 requires l264
+l269 requires l265
+l270: send 174764b to 0 tag 1
+l271: recv 174764b from 4 tag 1
+l272: calc 1000
+l270 requires l272
+l271 requires l272
+l272 requires l267
+l272 requires l268
+l273: send 174764b to 0 tag 1
+l274: recv 174764b from 4 tag 1
+l275: calc 1000
+l273 requires l275
+l274 requires l275
+l275 requires l270
+l275 requires l271
+l276: send 174764b to 0 tag 1
+l277: recv 174764b from 4 tag 1
+l278: calc 1000
+l276 requires l278
+l277 requires l278
+l278 requires l273
+l278 requires l274
+l279: send 174764b to 0 tag 0
+l280: recv 174764b from 4 tag 0
+l281: calc 95000
+l279 requires l281
+l280 requires l281
+l281 requires l276
+l281 requires l277
+l282: send 174764b to 0 tag 0
+l283: recv 174764b from 4 tag 0
+l284: calc 216000
+l282 requires l284
+l283 requires l284
+l284 requires l279
+l284 requires l280
+l285: send 174764b to 0 tag 0
+l286: recv 174764b from 4 tag 0
+l287: calc 212000
+l285 requires l287
+l286 requires l287
+l287 requires l282
+l287 requires l283
+l288: send 174764b to 0 tag 0
+l289: recv 174764b from 4 tag 0
+l290: calc 212000
+l288 requires l290
+l289 requires l290
+l290 requires l285
+l290 requires l286
+l291: send 174764b to 0 tag 0
+l292: recv 174764b from 4 tag 0
+l293: calc 218000
+l291 requires l293
+l292 requires l293
+l293 requires l288
+l293 requires l289
+l294: send 174764b to 0 tag 1
+l295: recv 174764b from 4 tag 1
+l296: calc 215000
+l294 requires l296
+l295 requires l296
+l296 requires l291
+l296 requires l292
+l297: send 174764b to 0 tag 1
+l298: recv 174764b from 4 tag 1
+l299: calc 2000
+l297 requires l299
+l298 requires l299
+l299 requires l294
+l299 requires l295
+l300: send 174764b to 0 tag 1
+l301: recv 174764b from 4 tag 1
+l302: calc 1000
+l300 requires l302
+l301 requires l302
+l302 requires l297
+l302 requires l298
+l303: send 174764b to 0 tag 1
+l304: recv 174764b from 4 tag 1
+l305: calc 1000
+l303 requires l305
+l304 requires l305
+l305 requires l300
+l305 requires l301
+l306: send 174764b to 0 tag 1
+l307: recv 174764b from 4 tag 1
+l308: calc 1000
+l306 requires l308
+l307 requires l308
+l308 requires l303
+l308 requires l304
+l309: send 1b to 0 tag 1000001
+l310: recv 1b from 4 tag 1000001
+l311: send 1b to 1 tag 1000001
+l311 requires l310
+l312: recv 1b from 3 tag 1000001
+l313: send 1b to 3 tag 1000001
+l313 requires l312
+l314: recv 1b from 1 tag 1000001
+l315: calc 0
+l315 requires l309
+l315 requires l311
+l315 requires l313
+l315 requires l314
+l316: calc 2000
+l309 requires l316
+l310 requires l316
+l312 requires l316
+l314 requires l316
+l316 requires l306
+l316 requires l307
+l317: send 1048584b to 4 tag 1000002
+l318: recv 1048584b from 4 tag 1000002
+l319: send 1048584b to 3 tag 1000002
+l319 requires l318
+l320: recv 1048584b from 3 tag 1000002
+l321: calc 0
+l321 requires l317
+l321 requires l319
+l321 requires l320
+l322: calc 1411000
+l317 requires l322
+l318 requires l322
+l320 requires l322
+l322 requires l315
+l323: send 4b to 1 tag 1000003
+l324: calc 0
+l324 requires l323
+l325: calc 889000
+l323 requires l325
+l325 requires l321
+l326: calc 1555000
+l326 requires l324
+}

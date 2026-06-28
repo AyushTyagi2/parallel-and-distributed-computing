@@ -1,0 +1,6 @@
+Nodes allocated: node[1-4]
+Total tasks: 4
+Rank 3 sees: 0 1 2 3 
+Rank 1 sees: 0 1 2 3 
+Rank 2 sees: 0 1 2 3 
+Rank 0 sees: 0 1 2 3 

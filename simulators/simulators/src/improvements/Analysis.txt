@@ -1,0 +1,23 @@
+================================================================================
+FINAL METRICS TABLE — Train/Test Split (proper evaluation on unseen nodes)
+================================================================================
+
+--- CDAC | Train: n∈{6,8,10,12}  |  Test: n∈{14,16} (unseen) ---
+Model        MAPE (train)     MAPE (TEST)      RMSE train (ms)    RMSE test (ms)
+--------------------------------------------------------------------------------
+LogGOP           89.6%            92.9%            78.61              98.83
+SimGrid         121.8%           120.3%           244.00             311.54
+XGBoost           3.9%             8.1%             2.15              13.41
+
+--- LitePie | Train: n∈{6,8}  |  Test: n=10 (unseen) ---
+Model        MAPE (train)     MAPE (TEST)      RMSE train (ms)    RMSE test (ms)
+--------------------------------------------------------------------------------
+LogGOP          306.5%           431.7%            54.69              75.29
+SimGrid         210.6%           367.1%           139.98             220.68
+XGBoost          11.0%           110.4%             0.91               5.58
+
+================================================================================
+XGBoost trained ONLY on train nodes. Test columns are true out-of-sample.
+Static simulators (LogGOP, SimGrid) use fixed parameters — train/test distinction
+  shows whether their error varies by node count, not by data leakage.
+================================================================================

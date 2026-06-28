@@ -1,0 +1,37 @@
+Running on nodes:
+node[1-10]
+======================
+---- Processes = 2 ----
+Running size 128
+Running size 512
+Running size 1024
+Running size 4096
+Running size 16384
+Running size 65536
+Running size 262144
+Running size 1048576
+Running size 4194304
+Running size 16777216
+---- Processes = 4 ----
+Running size 128
+Running size 512
+Running size 1024
+Running size 4096
+Running size 16384
+Running size 65536
+Running size 262144
+Running size 1048576
+Running size 4194304
+Running size 16777216
+---- Processes = 8 ----
+Running size 128
+Running size 512
+Running size 1024
+Running size 4096
+Running size 16384
+Running size 65536
+Running size 262144
+Running size 1048576
+Running size 4194304
+Running size 16777216
+Finished successfully.

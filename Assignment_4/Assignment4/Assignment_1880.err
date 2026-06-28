@@ -1,0 +1,7 @@
+slurmstepd-node9: error: *** STEP 1880.4 ON node9 CANCELLED AT 2026-02-19T19:46:39 ***
+srun: got SIGCONT
+slurmstepd-node1: error: *** JOB 1880 ON node1 CANCELLED AT 2026-02-19T19:46:39 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: forcing job termination
+srun: error: node10: task 1: Terminated
+srun: error: node9: task 0: Terminated

@@ -1,0 +1,7 @@
+Nodes allocated: node[1-10]
+Total tasks: 10
+Running P=2 Size=128
+Running P=2 Size=512
+Running P=2 Size=1024
+Running P=2 Size=4096
+Running P=2 Size=16384

@@ -1,0 +1,22 @@
+Nodes allocated: node[1-4]
+Total tasks: 4
+Hello from rank 1 out of 4
+Rank 1 recieved arr[0] = 1
+Rank 1 recieved arr[1] = 2
+Rank 1 recieved arr[2] = 3
+Rank 1 recieved arr[3] = 4
+Hello from rank 2 out of 4
+Rank 2 recieved arr[0] = 1
+Rank 2 recieved arr[1] = 2
+Rank 2 recieved arr[2] = 3
+Rank 2 recieved arr[3] = 4
+Hello from rank 0 out of 4
+Rank 0 recieved arr[0] = 1
+Rank 0 recieved arr[1] = 2
+Rank 0 recieved arr[2] = 3
+Rank 0 recieved arr[3] = 4
+Hello from rank 3 out of 4
+Rank 3 recieved arr[0] = 1
+Rank 3 recieved arr[1] = 2
+Rank 3 recieved arr[2] = 3
+Rank 3 recieved arr[3] = 4

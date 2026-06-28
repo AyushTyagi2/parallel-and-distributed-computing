@@ -1,0 +1,34 @@
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_reset_if_to: node5 [0]: pmixp_coll_ring.c:737: 0x2000540858f0: collective timeout seq=1
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_log: node5 [0]: pmixp_coll.c:286: Dumping collective state
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:755: 0x2000540858f0: COLL_FENCE_RING state seq=1
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:758: my peerid: 0:node1
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:765: neighbor id: next 1:node2, prev 1:node2
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:774: Context ptr=0x200054085970, #0, in-use=0
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:774: Context ptr=0x2000540859a8, #1, in-use=0
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:774: Context ptr=0x2000540859e0, #2, in-use=1
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:783: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:787: 	 neighbor contribs [2]:
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:820: 		 done contrib: -
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:822: 		 wait contrib: node2
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:824: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd-node5: error:  mpi/pmix_v5: pmixp_coll_ring_log: node5 [0]: pmixp_coll_ring.c:827: 	 buf (offset/size): 77/16384
+[node6:216022:0:216022] Caught signal 11 (Segmentation fault: address not mapped to object at address 0xf0)
+==== backtrace (tid: 216022) ====
+ 0  /lib/aarch64-linux-gnu/libucs.so.0(ucs_handle_error+0x2b4) [0x7fff79990424]
+ 1  /lib/aarch64-linux-gnu/libucs.so.0(+0x305a8) [0x7fff799905a8]
+ 2  /lib/aarch64-linux-gnu/libucs.so.0(+0x306d0) [0x7fff799906d0]
+ 3  linux-vdso.so.1(__kernel_rt_sigreturn+0) [0x7fff7a2b4808]
+ 4  /lib/aarch64-linux-gnu/libmpi.so.40(mca_pml_ob1_recv_frag_callback_match+0xa0) [0x7fff7a127da4]
+ 5  /lib/aarch64-linux-gnu/libopen-pal.so.80(+0xead04) [0x7fff798dad04]
+ 6  /lib/aarch64-linux-gnu/libevent_core-2.1.so.7(+0x1d970) [0x7fff796fd970]
+ 7  /lib/aarch64-linux-gnu/libevent_core-2.1.so.7(event_base_loop+0x414) [0x7fff796fe114]
+ 8  /lib/aarch64-linux-gnu/libopen-pal.so.80(+0x27238) [0x7fff79817238]
+ 9  /lib/aarch64-linux-gnu/libopen-pal.so.80(opal_progress+0xa8) [0x7fff79817308]
+10  /lib/aarch64-linux-gnu/libmpi.so.40(ompi_mpi_init+0x43c) [0x7fff79f6e97c]
+11  /lib/aarch64-linux-gnu/libmpi.so.40(MPI_Init+0x80) [0x7fff79fa2840]
+12  /mnt/gv0/home/ayush/Assignment4/twotree(+0xb60) [0x555561330b60]
+13  /lib/aarch64-linux-gnu/libc.so.6(+0x2229c) [0x7fff79d3229c]
+14  /lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x9c) [0x7fff79d3237c]
+15  /mnt/gv0/home/ayush/Assignment4/twotree(+0x930) [0x555561330930]
+=================================
+srun: error: node6: task 1: Segmentation fault

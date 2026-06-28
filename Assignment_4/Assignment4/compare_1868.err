@@ -1,0 +1,35 @@
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_reset_if_to: node7 [0]: pmixp_coll_ring.c:737: 0x200104085110: collective timeout seq=1
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_log: node7 [0]: pmixp_coll.c:286: Dumping collective state
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:755: 0x200104085110: COLL_FENCE_RING state seq=1
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:758: my peerid: 0:node1
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:765: neighbor id: next 1:node2, prev 1:node2
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:774: Context ptr=0x200104085190, #0, in-use=0
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:774: Context ptr=0x2001040851c8, #1, in-use=0
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:774: Context ptr=0x200104085200, #2, in-use=1
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:783: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:787: 	 neighbor contribs [2]:
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:820: 		 done contrib: -
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:822: 		 wait contrib: node2
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:824: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd-node7: error:  mpi/pmix_v5: pmixp_coll_ring_log: node7 [0]: pmixp_coll_ring.c:827: 	 buf (offset/size): 77/16384
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_reset_if_to: node8 [1]: pmixp_coll_ring.c:737: 0x20006c084770: collective timeout seq=1
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_log: node8 [1]: pmixp_coll.c:286: Dumping collective state
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:755: 0x20006c084770: COLL_FENCE_RING state seq=1
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:758: my peerid: 1:node2
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:765: neighbor id: next 0:node1, prev 0:node1
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:774: Context ptr=0x20006c0847f0, #0, in-use=0
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:774: Context ptr=0x20006c084828, #1, in-use=0
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:774: Context ptr=0x20006c084860, #2, in-use=1
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:783: 	 seq=1 contribs: loc=1/prev=0/fwd=0
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:787: 	 neighbor contribs [2]:
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:820: 		 done contrib: -
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:822: 		 wait contrib: node1
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:824: 	 status=PMIXP_COLL_RING_PROGRESS
+slurmstepd-node8: error:  mpi/pmix_v5: pmixp_coll_ring_log: node8 [1]: pmixp_coll_ring.c:827: 	 buf (offset/size): 56/16384
+slurmstepd-node3: error: *** STEP 1868.6 ON node3 CANCELLED AT 2026-02-19T19:37:21 ***
+srun: got SIGCONT
+slurmstepd-node1: error: *** JOB 1868 ON node1 CANCELLED AT 2026-02-19T19:37:21 ***
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: node3: task 0: Terminated
+srun: error: node4: task 1: Terminated

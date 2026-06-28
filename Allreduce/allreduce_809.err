@@ -1,0 +1,10 @@
+srun: error: node4: task 3: Exited with exit code 2
+srun: error: node1: task 0: Exited with exit code 2
+srun: error: node2: task 1: Exited with exit code 2
+slurmstepd-node4: error: couldn't chdir to `/mnt/gv0/home/ayush/Allreduce': No such file or directory: going to /tmp instead
+slurmstepd-node1: error: execve(): /mnt/gv0/ayush/Allreduce/q1: No such file or directory
+slurmstepd-node2: error: execve(): /mnt/gv0/ayush/Allreduce/q1: No such file or directory
+slurmstepd-node4: error: couldn't chdir to `/mnt/gv0/home/ayush/Allreduce': No such file or directory: going to /tmp instead
+slurmstepd-node4: error: execve(): /mnt/gv0/ayush/Allreduce/q1: No such file or directory
+slurmstepd-node3: error: execve(): /mnt/gv0/ayush/Allreduce/q1: No such file or directory
+srun: error: node3: task 2: Exited with exit code 2

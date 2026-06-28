@@ -1,0 +1,8 @@
+slurmstepd-node1: error: *** STEP 1829.0 ON node1 CANCELLED AT 2026-02-19T17:56:20 ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: node5: task 4: Exited with exit code 6
+srun: error: node6: task 5: Exited with exit code 6
+srun: error: node2: task 1: Killed
+srun: error: node4: task 3: Killed
+srun: error: node1: task 0: Killed
+srun: error: node3: task 2: Exited with exit code 6
